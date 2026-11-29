@@ -9298,6 +9298,21 @@
       "blurb": ""
     },
     {
+      "slug": "art-and-study-of-taiko-recital-2026-12-12",
+      "title": "The Art and Study of Taiko: Recital",
+      "start": "2026-12-12",
+      "end": null,
+      "city": "Torrance",
+      "venue": "Armstrong Theatre / Torrance Cultural Arts Center",
+      "address": "3330 Civic Center Dr, Torrance, CA 90503",
+      "category": "Music",
+      "cost": "$22 / $22 / $27",
+      "audience": "Anyone",
+      "url": "https://www.torrancearts.org/shows/the-art-and-study-of-taiko-recital",
+      "blurb": "",
+      "timeLabel": "Time TBA"
+    },
+    {
       "slug": "king-harbor-holiday-market-2026-12-12",
       "title": "King Harbor Holiday Market",
       "start": "2026-12-12T11:00:00-08:00",
@@ -9380,6 +9395,21 @@
       "audience": "Adults",
       "url": "https://thecomedyandmagicclub.com",
       "blurb": ""
+    },
+    {
+      "slug": "art-and-study-of-taiko-concert-2026-12-13",
+      "title": "The Art and Study of Taiko: Concert",
+      "start": "2026-12-13",
+      "end": null,
+      "city": "Torrance",
+      "venue": "Armstrong Theatre / Torrance Cultural Arts Center",
+      "address": "3330 Civic Center Dr, Torrance, CA 90503",
+      "category": "Music",
+      "cost": "$22 / $22 / $27",
+      "audience": "Anyone",
+      "url": "https://www.torrancearts.org/shows/taikoconcert",
+      "blurb": "",
+      "timeLabel": "Time TBA"
     },
     {
       "slug": "torrance-antique-street-faire-2026-12-13",
@@ -9765,6 +9795,51 @@
       "url": "https://thecomedyandmagicclub.com/events/",
       "blurb": "",
       "timeLabel": "Doors 6:30pm, show 8pm"
+    },
+    {
+      "slug": "what-the-constitution-means-to-me-2027-01-08",
+      "title": "What the Constitution Means to Me",
+      "start": "2027-01-08",
+      "end": null,
+      "city": "Torrance",
+      "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+      "address": "3330 Civic Center Dr, Torrance, CA 90503",
+      "category": "Other",
+      "cost": "$37",
+      "audience": "Anyone",
+      "url": "https://www.torrancearts.org/shows/what-the-constitution-means-to-me",
+      "blurb": "",
+      "timeLabel": "Time TBA"
+    },
+    {
+      "slug": "what-the-constitution-means-to-me-2027-01-09",
+      "title": "What the Constitution Means to Me",
+      "start": "2027-01-09",
+      "end": null,
+      "city": "Torrance",
+      "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+      "address": "3330 Civic Center Dr, Torrance, CA 90503",
+      "category": "Other",
+      "cost": "$37",
+      "audience": "Anyone",
+      "url": "https://www.torrancearts.org/shows/what-the-constitution-means-to-me",
+      "blurb": "",
+      "timeLabel": "Time TBA"
+    },
+    {
+      "slug": "what-the-constitution-means-to-me-2027-01-10",
+      "title": "What the Constitution Means to Me",
+      "start": "2027-01-10",
+      "end": null,
+      "city": "Torrance",
+      "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+      "address": "3330 Civic Center Dr, Torrance, CA 90503",
+      "category": "Other",
+      "cost": "$37",
+      "audience": "Anyone",
+      "url": "https://www.torrancearts.org/shows/what-the-constitution-means-to-me",
+      "blurb": "",
+      "timeLabel": "Time TBA"
     },
     {
       "slug": "halloween-jack-spinouts-deep-end-2027-01-09",
