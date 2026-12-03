@@ -8772,20 +8772,6 @@
       "blurb": ""
     },
     {
-      "slug": "joy-around-the-world-tree-lighting-2026-12-03",
-      "title": "Joy Around the World Tree Lighting",
-      "start": "2026-12-03T15:00:00-08:00",
-      "end": "2026-12-03T19:00:00-08:00",
-      "city": "El Segundo",
-      "venue": "City Hall Plaza",
-      "address": "350 Main St, El Segundo, CA 90245",
-      "category": "Other",
-      "cost": "Free",
-      "audience": "Anyone",
-      "url": "https://content.govdelivery.com/accounts/CAELSEGUNDO/bulletins/430b21b",
-      "blurb": ""
-    },
-    {
       "slug": "craig-shoemaker-cmc-2026-12-03",
       "title": "Craig \"The Lovemaster\" Shoemaker",
       "start": "2026-12-03T18:30:00-08:00",
@@ -8858,7 +8844,7 @@
     },
     {
       "slug": "10-comics-show-cmc-2026-12-04",
-      "title": "Dominique, Ryan Goldsher, Chad Kroeger & more",
+      "title": "Dominique, Francisco Ramos, Ryan Goldsher, Chad Kroeger & more",
       "start": "2026-12-04T20:00:00-08:00",
       "end": null,
       "city": "Hermosa",
@@ -8867,7 +8853,7 @@
       "category": "Comedy",
       "cost": "$27",
       "audience": "Adults",
-      "url": "https://thecomedyandmagicclub.com",
+      "url": "https://thecomedyandmagicclub.com/events/",
       "blurb": ""
     },
     {
@@ -9139,6 +9125,20 @@
       "blurb": ""
     },
     {
+      "slug": "sounds-of-the-season-pvsband-2026-12-06",
+      "title": "The Sounds of the Season (Palos Verdes Symphonic Band)",
+      "start": "2026-12-06T16:00:00-08:00",
+      "end": "2026-12-06T18:00:00-08:00",
+      "city": "Redondo",
+      "venue": "Riviera United Methodist Church",
+      "address": "375 Palos Verdes Blvd, Redondo Beach, CA 90277",
+      "category": "Music",
+      "cost": "Free",
+      "audience": "Anyone",
+      "url": "https://www.pvsband.org/schedule/holiday-concert-1",
+      "blurb": ""
+    },
+    {
       "slug": "plant-swap-peninsula-center-2026-11-16",
       "title": "Plant Swap",
       "start": "2026-11-16T17:30:00-08:00",
@@ -9209,6 +9209,21 @@
       "url": "https://deependlive.com/",
       "blurb": "",
       "timeLabel": "Doors 6:30pm, show 7:30pm"
+    },
+    {
+      "slug": "joy-around-the-world-festival-holidays-2026-12-10",
+      "title": "Joy Around the World: Festival of Holidays, Menorah and Tree Lighting",
+      "start": "2026-12-10T15:00:00-08:00",
+      "end": "2026-12-10T19:00:00-08:00",
+      "city": "El Segundo",
+      "venue": "City Hall Plaza and 300 block of Main St",
+      "address": "350 Main St, El Segundo, CA 90245",
+      "category": "Other",
+      "cost": "Free",
+      "audience": "Anyone",
+      "url": "https://www.elsegundo.gov/Home/Components/Calendar/Event/11191/268322",
+      "blurb": "",
+      "timeLabel": "3pm to 7pm. Menorah 5:30pm, tree 6pm"
     },
     {
       "slug": "monique-marvez-cmc-2026-12-10",
@@ -9423,6 +9438,20 @@
       "cost": "Free, pets OK",
       "audience": "Anyone",
       "url": "https://www.torranceca.gov/Our-Community/Events/Downtown-Torrance-Antique-Street-Faire",
+      "blurb": ""
+    },
+    {
+      "slug": "el-segundo-holiday-parade-2026-12-13",
+      "title": "El Segundo Holiday Parade (62nd annual, theme Jingle Bell Rock)",
+      "start": "2026-12-13T13:00:00-08:00",
+      "end": "2026-12-13T15:00:00-08:00",
+      "city": "El Segundo",
+      "venue": "Main St (300 block)",
+      "address": "300 block of Main St, El Segundo, CA 90245",
+      "category": "Other",
+      "cost": "Free",
+      "audience": "Anyone",
+      "url": "https://www.elsegundo.gov/Home/Components/Calendar/Event/11393/268322",
       "blurb": ""
     },
     {
@@ -9929,6 +9958,20 @@
       "timeLabel": "Doors 7pm, show 7:30pm"
     },
     {
+      "slug": "brothers-figaro-old-time-christmas-2026-12-16",
+      "title": "The Brothers Figaro Old Time Christmas Show",
+      "start": "2026-12-16T17:30:00-08:00",
+      "end": "2026-12-16T19:00:00-08:00",
+      "city": "El Segundo",
+      "venue": "El Segundo Public Library Reading Lounge",
+      "address": "111 W. Mariposa Ave, El Segundo, CA 90245",
+      "category": "Music",
+      "cost": "Free",
+      "audience": "Anyone",
+      "url": "https://www.elsegundo.gov/Home/Components/Calendar/Event/11387/268322",
+      "blurb": ""
+    },
+    {
       "slug": "boots-on-the-pier-deep-end-2026-12-16",
       "title": "Boots on the Pier: Wednesday Country Night ft. Line Dance Lessons with Julianne Hartman",
       "start": "2026-12-16T19:00:00-08:00",
@@ -10002,6 +10045,20 @@
       "url": "https://deependlive.com/",
       "blurb": "With Flowbis and La Penita on the pier.",
       "timeLabel": "Doors 7pm, show 8pm"
+    },
+    {
+      "slug": "electric-duke-lighthouse-2027-01-16",
+      "title": "Electric Duke (Bowie tribute)",
+      "start": "2027-01-16T16:00:00-08:00",
+      "end": "2027-01-16T19:00:00-08:00",
+      "city": "Hermosa",
+      "venue": "Lighthouse Cafe",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "category": "Music",
+      "cost": "$12.51",
+      "audience": "Adults",
+      "url": "https://davidbowietribhermosa.eventbrite.com",
+      "blurb": ""
     },
     {
       "slug": "dead-peaches-deep-end-2027-01-16",
@@ -10395,6 +10452,48 @@
       "timeLabel": "Doors 6:30pm, show 8pm"
     },
     {
+      "slug": "joel-gaines-toca-2027-01-22",
+      "title": "Joel Gaines",
+      "start": "2027-01-22T11:00:00-08:00",
+      "end": null,
+      "city": "Torrance",
+      "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+      "address": "3330 Civic Center Dr, Torrance, CA 90503",
+      "category": "Music",
+      "cost": "$37 GA or $65 with dinner",
+      "audience": "Anyone",
+      "url": "https://www.torrancearts.org/shows/joel-gaines",
+      "blurb": ""
+    },
+    {
+      "slug": "joel-gaines-toca-2027-01-23",
+      "title": "Joel Gaines",
+      "start": "2027-01-23T11:00:00-08:00",
+      "end": null,
+      "city": "Torrance",
+      "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+      "address": "3330 Civic Center Dr, Torrance, CA 90503",
+      "category": "Music",
+      "cost": "$37 GA or $65 with dinner",
+      "audience": "Anyone",
+      "url": "https://www.torrancearts.org/shows/joel-gaines",
+      "blurb": ""
+    },
+    {
+      "slug": "chevy-metal-lighthouse-2027-01-23",
+      "title": "Chevy Metal (rock covers)",
+      "start": "2027-01-23T16:00:00-08:00",
+      "end": "2027-01-23T19:00:00-08:00",
+      "city": "Hermosa",
+      "venue": "Lighthouse Cafe",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "category": "Music",
+      "cost": "$23.18",
+      "audience": "Adults",
+      "url": "https://chevymetalhermosa.eventbrite.com",
+      "blurb": ""
+    },
+    {
       "slug": "missing-persons-tommy-tutone-deep-end-2027-01-23",
       "title": "Missing Persons w/ Tommy Tutone",
       "start": "2027-01-23T19:00:00-08:00",
@@ -10408,6 +10507,20 @@
       "url": "https://deependlive.com/",
       "blurb": "",
       "timeLabel": "Doors 7pm, show 8pm"
+    },
+    {
+      "slug": "new-romantics-lighthouse-2027-01-24",
+      "title": "New Romantics (Taylor Swift tribute)",
+      "start": "2027-01-24T14:00:00-08:00",
+      "end": "2027-01-24T16:30:00-08:00",
+      "city": "Hermosa",
+      "venue": "Lighthouse Cafe",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "category": "Music",
+      "cost": "$23.18",
+      "audience": "Anyone",
+      "url": "https://taylorswifttribhermosa.eventbrite.com",
+      "blurb": ""
     },
     {
       "slug": "hi-cal-dead-deep-end-2027-01-24",
@@ -10531,7 +10644,7 @@
     },
     {
       "slug": "trippie-tuesdays-deep-end-2026-12-15",
-      "title": "Trippie Tuesdays: Jam Bands on the Pier",
+      "title": "Trippy Tuesdays: Jam Bands on the Pier",
       "start": "2026-12-15T19:30:00-08:00",
       "end": null,
       "city": "Redondo",
@@ -10546,7 +10659,7 @@
     },
     {
       "slug": "trippie-tuesdays-deep-end-2026-12-22",
-      "title": "Trippie Tuesdays: Jam Bands on the Pier",
+      "title": "Trippy Tuesdays: Jam Bands on the Pier",
       "start": "2026-12-22T19:30:00-08:00",
       "end": null,
       "city": "Redondo",
@@ -10561,7 +10674,7 @@
     },
     {
       "slug": "trippie-tuesdays-deep-end-2026-12-29",
-      "title": "Trippie Tuesdays: Jam Bands on the Pier",
+      "title": "Trippy Tuesdays: Jam Bands on the Pier",
       "start": "2026-12-29T19:30:00-08:00",
       "end": null,
       "city": "Redondo",
