@@ -8942,6 +8942,21 @@
       "blurb": ""
     },
     {
+      "slug": "local-love-weekend-dtmb-2026-12-05",
+      "title": "Local Love Weekend",
+      "start": "2026-12-05T10:00:00-08:00",
+      "end": "2026-12-05T20:00:00-08:00",
+      "city": "Manhattan",
+      "venue": "Downtown Manhattan Beach (near the pier)",
+      "address": "Manhattan Beach Blvd at the Pier, Manhattan Beach, CA 90266",
+      "category": "Other",
+      "cost": "Free",
+      "audience": "Anyone",
+      "url": "https://www.downtownmanhattanbeach.com/event-list",
+      "blurb": "",
+      "timeLabel": "10am to 8pm. Carolers 11am, Santa 12pm to 2pm"
+    },
+    {
       "slug": "chla-holiday-party-toy-drive-2026-12-05",
       "title": "CHLA Holiday Party & Toy Drive",
       "start": "2026-12-05T11:00:00-08:00",
@@ -9079,8 +9094,9 @@
       "category": "Other",
       "cost": "Free",
       "audience": "Anyone",
-      "url": "https://experiencemb.com/news/manhattan-beach-holiday-events-2026-pier-lighting-holiday-stroll-and-fireworks",
-      "blurb": ""
+      "url": "https://www.visitnorthmanhattanbeach.com/holiday-stroll",
+      "blurb": "",
+      "timeLabel": "4pm to 8pm. Santa 4:15pm, magic shows 5, 6 and 7pm"
     },
     {
       "slug": "70s-vs-80s-lighthouse-2026-12-06",
@@ -10452,34 +10468,6 @@
       "timeLabel": "Doors 6:30pm, show 8pm"
     },
     {
-      "slug": "joel-gaines-toca-2027-01-22",
-      "title": "Joel Gaines",
-      "start": "2027-01-22T11:00:00-08:00",
-      "end": null,
-      "city": "Torrance",
-      "venue": "Nakano Theatre / Torrance Cultural Arts Center",
-      "address": "3330 Civic Center Dr, Torrance, CA 90503",
-      "category": "Music",
-      "cost": "$37 GA or $65 with dinner",
-      "audience": "Anyone",
-      "url": "https://www.torrancearts.org/shows/joel-gaines",
-      "blurb": ""
-    },
-    {
-      "slug": "joel-gaines-toca-2027-01-23",
-      "title": "Joel Gaines",
-      "start": "2027-01-23T11:00:00-08:00",
-      "end": null,
-      "city": "Torrance",
-      "venue": "Nakano Theatre / Torrance Cultural Arts Center",
-      "address": "3330 Civic Center Dr, Torrance, CA 90503",
-      "category": "Music",
-      "cost": "$37 GA or $65 with dinner",
-      "audience": "Anyone",
-      "url": "https://www.torrancearts.org/shows/joel-gaines",
-      "blurb": ""
-    },
-    {
       "slug": "chevy-metal-lighthouse-2027-01-23",
       "title": "Chevy Metal (rock covers)",
       "start": "2027-01-23T16:00:00-08:00",
@@ -10596,21 +10584,6 @@
       "url": "https://www.torrancememorialfoundation.org/holiday-festival",
       "blurb": "",
       "timeLabel": "10am to 4pm (free health screenings)"
-    },
-    {
-      "slug": "happy-thursdays-deep-end-2026-12-03",
-      "title": "Happy Thursdays: House & Beyond",
-      "start": "2026-12-03T19:30:00-08:00",
-      "end": null,
-      "city": "Redondo",
-      "venue": "Deep End Live",
-      "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
-      "category": "Music",
-      "cost": "$6.15",
-      "audience": "Adults",
-      "url": "https://deependlive.com/",
-      "blurb": "",
-      "timeLabel": "Doors 7:30pm, show 8pm"
     },
     {
       "slug": "happy-thursdays-deep-end-2026-12-10",
