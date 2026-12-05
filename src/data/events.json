@@ -8844,7 +8844,7 @@
     },
     {
       "slug": "10-comics-show-cmc-2026-12-04",
-      "title": "Dominique, Francisco Ramos, Ryan Goldsher, Chad Kroeger & more",
+      "title": "Dominique, Francisco Ramos, Ryan Goldsher, Bruce Gold & Matt Kirshen",
       "start": "2026-12-04T20:00:00-08:00",
       "end": null,
       "city": "Hermosa",
@@ -9916,6 +9916,21 @@
       "blurb": ""
     },
     {
+      "slug": "jay-leno-cmc-2027-01-10",
+      "title": "Jay Leno",
+      "start": "2027-01-10T17:00:00-08:00",
+      "end": null,
+      "city": "Hermosa",
+      "venue": "Comedy & Magic Club",
+      "address": "1018 Hermosa Ave, Hermosa Beach, CA 90254",
+      "category": "Comedy",
+      "cost": "$37",
+      "audience": "Adults",
+      "url": "https://thecomedyandmagicclub.com/events/",
+      "blurb": "",
+      "timeLabel": "Doors 5pm, show 7pm"
+    },
+    {
       "slug": "harry-sutter-memorial-turkey-trot-2026-11-26",
       "title": "Harry Sutter Memorial Turkey Trot (3-mile fun run)",
       "start": "2026-11-26T08:00:00-08:00",
@@ -10104,6 +10119,21 @@
       "audience": "Adults",
       "url": "https://61candleshermosa.eventbrite.com",
       "blurb": "80s tribute at the Lighthouse. Limited free tickets. 21+."
+    },
+    {
+      "slug": "jay-leno-cmc-2027-01-17",
+      "title": "Jay Leno",
+      "start": "2027-01-17T17:00:00-08:00",
+      "end": null,
+      "city": "Hermosa",
+      "venue": "Comedy & Magic Club",
+      "address": "1018 Hermosa Ave, Hermosa Beach, CA 90254",
+      "category": "Comedy",
+      "cost": "$37",
+      "audience": "Adults",
+      "url": "https://thecomedyandmagicclub.com/events/",
+      "blurb": "",
+      "timeLabel": "Doors 5pm, show 7pm"
     },
     {
       "slug": "mas-attack-2026-torrance-art-museum-2026-12-05",
@@ -10438,6 +10468,21 @@
       "timeLabel": "Doors 9:30pm, show 10pm"
     },
     {
+      "slug": "ryan-hamilton-cmc-2027-01-19",
+      "title": "Ryan Hamilton",
+      "start": "2027-01-19T18:30:00-08:00",
+      "end": null,
+      "city": "Hermosa",
+      "venue": "Comedy & Magic Club",
+      "address": "1018 Hermosa Ave, Hermosa Beach, CA 90254",
+      "category": "Comedy",
+      "cost": "$27",
+      "audience": "Adults",
+      "url": "https://thecomedyandmagicclub.com/events/",
+      "blurb": "",
+      "timeLabel": "Doors 6:30pm, show 8pm"
+    },
+    {
       "slug": "ian-bagg-cmc-2027-01-20",
       "title": "Ian Bagg",
       "start": "2027-01-20T18:30:00-08:00",
@@ -10509,6 +10554,21 @@
       "audience": "Anyone",
       "url": "https://taylorswifttribhermosa.eventbrite.com",
       "blurb": ""
+    },
+    {
+      "slug": "jay-leno-cmc-2027-01-24",
+      "title": "Jay Leno",
+      "start": "2027-01-24T17:00:00-08:00",
+      "end": null,
+      "city": "Hermosa",
+      "venue": "Comedy & Magic Club",
+      "address": "1018 Hermosa Ave, Hermosa Beach, CA 90254",
+      "category": "Comedy",
+      "cost": "$37",
+      "audience": "Adults",
+      "url": "https://thecomedyandmagicclub.com/events/",
+      "blurb": "",
+      "timeLabel": "Doors 5pm, show 7pm"
     },
     {
       "slug": "hi-cal-dead-deep-end-2027-01-24",
