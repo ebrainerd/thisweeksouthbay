@@ -9,6 +9,7 @@ export default defineConfig({
   redirects: {
     '/event/joy-around-the-world-tree-lighting-2026-12-03':
       '/event/joy-around-the-world-festival-holidays-2026-12-10',
+    '/event/winter-wonderland-mom-said-yes-2026-12-06': '/',
   },
   integrations: [
     sitemap({

@@ -4,6 +4,11 @@
       "source": "/event/joy-around-the-world-tree-lighting-2026-12-03",
       "destination": "/event/joy-around-the-world-festival-holidays-2026-12-10",
       "permanent": true
+    },
+    {
+      "source": "/event/winter-wonderland-mom-said-yes-2026-12-06",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
