@@ -9049,7 +9049,7 @@
       "venue": "Deep End Live",
       "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
       "category": "Music",
-      "cost": "$18.15 to $77.15",
+      "cost": "$18.15 to $66.15",
       "audience": "Adults",
       "url": "https://deependlive.com/",
       "blurb": "",
@@ -9628,6 +9628,21 @@
       "blurb": ""
     },
     {
+      "slug": "sunday-current-indie-after-party-deep-end-2026-12-20",
+      "title": "Sunday Current: Indie After Party",
+      "start": "2026-12-20T13:00:00-08:00",
+      "end": null,
+      "city": "Redondo",
+      "venue": "Deep End Live",
+      "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
+      "category": "Music",
+      "cost": "Free",
+      "audience": "Adults",
+      "url": "https://deependlive.com/",
+      "blurb": "",
+      "timeLabel": "Doors 1pm, show 2pm"
+    },
+    {
       "slug": "jay-leno-cmc-2026-12-20",
       "title": "Jay Leno",
       "start": "2026-12-20T17:00:00-08:00",
@@ -9725,6 +9740,21 @@
       "audience": "Adults",
       "url": "https://rockstallionhermosa.eventbrite.com",
       "blurb": ""
+    },
+    {
+      "slug": "10-comics-show-cmc-2026-12-27",
+      "title": "10 Comics Show",
+      "start": "2026-12-27T17:30:00-08:00",
+      "end": null,
+      "city": "Hermosa",
+      "venue": "Comedy & Magic Club",
+      "address": "1018 Hermosa Ave, Hermosa Beach, CA 90254",
+      "category": "Comedy",
+      "cost": "$27",
+      "audience": "Adults",
+      "url": "https://thecomedyandmagicclub.com/events/",
+      "blurb": "",
+      "timeLabel": "Doors 5:30pm, show 7pm"
     },
     {
       "slug": "happy-thursdays-deep-end-2026-11-19",
@@ -10179,6 +10209,21 @@
       "timeLabel": "Doors 8pm, show 8:30pm"
     },
     {
+      "slug": "jay-leno-cmc-2027-01-03",
+      "title": "Jay Leno",
+      "start": "2027-01-03T17:00:00-08:00",
+      "end": null,
+      "city": "Hermosa",
+      "venue": "Comedy & Magic Club",
+      "address": "1018 Hermosa Ave, Hermosa Beach, CA 90254",
+      "category": "Comedy",
+      "cost": "$37",
+      "audience": "Adults",
+      "url": "https://thecomedyandmagicclub.com/events/",
+      "blurb": "",
+      "timeLabel": "Doors 5pm, show 7pm"
+    },
+    {
       "slug": "yachtzee-deep-end-2027-01-08",
       "title": "Yachtzee (Yacht Rock party)",
       "start": "2027-01-08T19:00:00-08:00",
@@ -10394,7 +10439,7 @@
     },
     {
       "slug": "block-ali-deep-end-2026-12-06",
-      "title": "Block Ali (free show)",
+      "title": "Sunday Current: Block Ali",
       "start": "2026-12-06T13:00:00-08:00",
       "end": null,
       "city": "Redondo",
@@ -10511,6 +10556,21 @@
       "url": "https://thecomedyandmagicclub.com/events/",
       "blurb": "",
       "timeLabel": "Doors 6:30pm, show 8pm"
+    },
+    {
+      "slug": "y2k-fridays-mickey-avalon-lighthouse-2027-01-22",
+      "title": "Y2K Fridays with Y2KY2K! plus guest Mickey Avalon",
+      "start": "2027-01-22T20:00:00-08:00",
+      "end": "2027-01-23T01:30:00-08:00",
+      "city": "Hermosa",
+      "venue": "Lighthouse Cafe",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "category": "Music",
+      "cost": "Free (limited tickets)",
+      "audience": "Adults",
+      "url": "https://y2kmickeyavalon.eventbrite.com",
+      "blurb": "",
+      "timeLabel": "8pm to 1:30am. Mickey Avalon and DJ Blacksheep at midnight"
     },
     {
       "slug": "chevy-metal-lighthouse-2027-01-23",
