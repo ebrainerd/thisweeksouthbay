@@ -9272,6 +9272,21 @@
       "timeLabel": "Time TBA"
     },
     {
+      "slug": "inaugural-tree-lighting-hotel-hermosa-2026-12-11",
+      "title": "Inaugural Tree Lighting at Hotel Hermosa",
+      "start": "2026-12-11T16:00:00-08:00",
+      "end": "2026-12-11T18:00:00-08:00",
+      "city": "Hermosa",
+      "venue": "The Yard at Hotel Hermosa",
+      "address": "2515 Pacific Coast Highway, Hermosa Beach, CA 90254",
+      "category": "Community",
+      "cost": "Free, reserve tickets",
+      "audience": "Anyone",
+      "url": "https://www.eventbrite.com/e/inaugural-tree-lighting-at-hotel-hermosa-tickets-2004407039412",
+      "blurb": "",
+      "timeLabel": "4pm to 6pm. Tree 5:15pm"
+    },
+    {
       "slug": "frozen-sing-along-malaga-cove-2026-12-11",
       "title": "Family Movie Sing-Along: Frozen (2013)",
       "start": "2026-12-11T16:00:00-08:00",
@@ -9284,6 +9299,21 @@
       "audience": "Anyone",
       "url": "https://pvld.libnet.info/event/17767142",
       "blurb": ""
+    },
+    {
+      "slug": "12-bars-of-christmas-hermosa-2026-12-11",
+      "title": "12 Bars of Christmas (30th anniversary pub crawl + Beach Cities Toy Drive)",
+      "start": "2026-12-11T18:00:00-08:00",
+      "end": "2026-12-12T01:00:00-08:00",
+      "city": "Hermosa",
+      "venue": "downtown Hermosa Beach / Pier Plaza",
+      "address": "1 Pier Ave, Hermosa Beach, CA 90254",
+      "category": "Other",
+      "cost": "Free",
+      "audience": "Adults",
+      "url": "https://12barshermosa.com/",
+      "blurb": "",
+      "timeLabel": "6pm to 1am"
     },
     {
       "slug": "long-beach-dub-all-stars-deep-end-2026-12-11",
@@ -9440,6 +9470,20 @@
       "cost": "Free, pets OK",
       "audience": "Anyone",
       "url": "https://www.torranceca.gov/Our-Community/Events/Downtown-Torrance-Antique-Street-Faire",
+      "blurb": ""
+    },
+    {
+      "slug": "grown-up-book-fair-holiday-market-2026-12-13",
+      "title": "Grown Up Book Fair + Holiday Market",
+      "start": "2026-12-13T12:00:00-08:00",
+      "end": "2026-12-13T16:00:00-08:00",
+      "city": "Hermosa",
+      "venue": "Clark Building",
+      "address": "861 Valley Drive, Hermosa Beach, CA 90254",
+      "category": "Market",
+      "cost": "Free",
+      "audience": "Anyone",
+      "url": "https://www.eventbrite.com/e/grown-up-book-fair-holiday-market-tickets-2005661166540",
       "blurb": ""
     },
     {
@@ -10723,7 +10767,7 @@
     },
     {
       "slug": "trippie-tuesdays-deep-end-2026-12-15",
-      "title": "Trippy Tuesdays: Jam Bands on the Pier",
+      "title": "Trippie Tuesdays: Jam Bands on the Pier",
       "start": "2026-12-15T19:30:00-08:00",
       "end": null,
       "city": "Redondo",
@@ -10738,7 +10782,7 @@
     },
     {
       "slug": "trippie-tuesdays-deep-end-2026-12-22",
-      "title": "Trippy Tuesdays: Jam Bands on the Pier",
+      "title": "Trippie Tuesdays: Jam Bands on the Pier",
       "start": "2026-12-22T19:30:00-08:00",
       "end": null,
       "city": "Redondo",
@@ -10753,7 +10797,7 @@
     },
     {
       "slug": "trippie-tuesdays-deep-end-2026-12-29",
-      "title": "Trippy Tuesdays: Jam Bands on the Pier",
+      "title": "Trippie Tuesdays: Jam Bands on the Pier",
       "start": "2026-12-29T19:30:00-08:00",
       "end": null,
       "city": "Redondo",
