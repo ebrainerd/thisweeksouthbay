@@ -1,5 +1,5 @@
 ---
-const WAITLIST = 'https://this-week.app/?utm_source=thisweeksouthbay&utm_medium=site_banner';
+const APP_URL = 'https://this-week.app/?utm_source=thisweeksouthbay&utm_medium=site_banner';
 
 const screens = [
   { name: 'event', alt: '' },
@@ -24,14 +24,14 @@ const screens = [
   </div>
 
   <div class="promo-copy">
-    <p class="promo-kicker">New app</p>
-    <p class="promo-title" id="app-promo-title">This Week is coming to iPhone.</p>
+    <p class="promo-kicker">Now on the App Store</p>
+    <p class="promo-title" id="app-promo-title">This Week is on iPhone.</p>
     <p class="promo-line">
       A weekly board of things to do, a map, and event details with reminders.
     </p>
   </div>
 
-  <a class="promo-cta" href={WAITLIST}>Join the app waitlist<span aria-hidden="true"> →</span></a>
+  <a class="promo-cta" href={APP_URL}>Get the This Week app<span aria-hidden="true"> →</span></a>
 
   <button class="promo-close" type="button" aria-label="Dismiss the This Week app banner">
     <span aria-hidden="true">×</span>
