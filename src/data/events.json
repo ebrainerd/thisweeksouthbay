@@ -9804,7 +9804,7 @@
     {
       "slug": "rockstallion-lighthouse-2026-12-27",
       "title": "Rockstallion",
-      "start": "2026-12-27T14:00:00-08:00",
+      "start": "2026-12-27T15:00:00-08:00",
       "end": null,
       "city": "Hermosa",
       "venue": "Lighthouse Cafe",
@@ -10953,6 +10953,49 @@
       "url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale",
       "blurb": "",
       "timeLabel": "10am to 8pm daily"
+    },
+    {
+      "slug": "holiday-lights-train-wilson-park-2026-12-18",
+      "title": "Holiday Lights Train",
+      "start": "2026-12-18T17:15:00-08:00",
+      "end": "2026-12-18T20:15:00-08:00",
+      "city": "Torrance",
+      "venue": "Wilson Park, Torrance",
+      "address": "Wilson Park, Torrance, CA 90501",
+      "category": "Other",
+      "cost": "$10 per rider (32\" or taller)",
+      "audience": "Anyone",
+      "url": "https://discovertorrance.com/events/holiday-lights-train/",
+      "blurb": ""
+    },
+    {
+      "slug": "holiday-lights-train-wilson-park-2026-12-19",
+      "title": "Holiday Lights Train",
+      "start": "2026-12-19T17:15:00-08:00",
+      "end": "2026-12-19T20:15:00-08:00",
+      "city": "Torrance",
+      "venue": "Wilson Park, Torrance",
+      "address": "Wilson Park, Torrance, CA 90501",
+      "category": "Other",
+      "cost": "$10 per rider (32\" or taller)",
+      "audience": "Anyone",
+      "url": "https://discovertorrance.com/events/holiday-lights-train/",
+      "blurb": ""
+    },
+    {
+      "slug": "pennys-super-smash-up-birthday-deep-end-2026-12-19",
+      "title": "Penny's Super Smash Up Birthday w/ members of Tomorrow's Bad Seeds, Red Hot Tribute, The Lucky Ones, Ease Up & Krooked Trees",
+      "start": "2026-12-19T19:00:00-08:00",
+      "end": null,
+      "city": "Redondo",
+      "venue": "Deep End Live",
+      "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
+      "category": "Music",
+      "cost": "$18.15",
+      "audience": "Adults",
+      "url": "https://deependlive.com/event/pennys-super-smash-up-birthday-w-members-of-tomorrows-bad-seeds-red-hot-tribute-the-lucky-ones-ease-up-krooked-trees/deep-end-live/redondo-beach-california/",
+      "blurb": "",
+      "timeLabel": "Doors 7pm, show 8pm"
     }
   ],
   "lastIssue": {
