@@ -1,0 +1,77 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EventRow from '../components/EventRow.astro';
+import AppPromo from '../components/AppPromo.astro';
+import { catalog, groupByWeekday, laDateKey } from '../lib/events';
+
+const nyeEvents = catalog.events
+  .filter((event) => {
+    const day = laDateKey(event.start);
+    return day === '2026-12-31' || day === '2027-01-01';
+  })
+  .sort((a, b) => a.start.localeCompare(b.start));
+
+const days = groupByWeekday(nyeEvents).map((group) => ({
+  ...group,
+  label:
+    group.key === '2026-12-31'
+      ? "New Year's Eve, Thu Dec 31"
+      : group.key === '2027-01-01'
+        ? "New Year's Day, Fri Jan 1"
+        : group.label,
+}));
+
+const description =
+  "New Year's Eve and New Year's Day events in Hermosa Beach, Manhattan Beach, Redondo, El Segundo, and Torrance. Priced and free listings from This Week South Bay.";
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: "South Bay New Year's Eve and Day 2026-2027",
+  url: 'https://www.thisweeksouthbay.com/new-years-south-bay',
+  description,
+  isPartOf: {
+    '@type': 'WebSite',
+    name: 'This Week South Bay',
+    url: 'https://www.thisweeksouthbay.com/',
+  },
+};
+---
+
+<Layout
+  title="South Bay New Year's Eve & Day 2026-2027 | Hermosa, MB, Redondo"
+  description={description}
+  current="nye"
+  canonicalPath="/new-years-south-bay"
+  jsonLd={jsonLd}
+>
+  <header class="masthead">
+    <h1 class="kicker">South Bay New Year's Eve and Day</h1>
+    <p class="cities">
+      Hermosa · Manhattan Beach · Redondo · El Segundo · Torrance
+    </p>
+    <p class="issue">Thu Dec 31, 2026 to Fri Jan 1, 2027</p>
+    <p class="line"><a href="/">This week</a> · <a href="/next-week">Next week</a></p>
+  </header>
+
+  <AppPromo />
+
+  {
+    days.length === 0 ? (
+      <article class="spare">
+        <p>Board is filling.</p>
+      </article>
+    ) : (
+      days.map((day) => (
+        <section class="day">
+          <h2 class="day-label">{day.label}</h2>
+          <ol class="list">
+            {day.events.map((event) => (
+              <EventRow event={event} />
+            ))}
+          </ol>
+        </section>
+      ))
+    )
+  }
+</Layout>
