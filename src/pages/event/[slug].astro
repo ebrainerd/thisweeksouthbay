@@ -32,7 +32,6 @@ const jsonLd: Record<string, unknown> = {
   '@context': 'https://schema.org',
   '@type': 'Event',
   name: event.title,
-  description: event.blurb,
   startDate: event.start,
   eventStatus: 'https://schema.org/EventScheduled',
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
@@ -54,6 +53,10 @@ const jsonLd: Record<string, unknown> = {
   },
   url: canonicalUrl,
 };
+
+if (event.blurb) {
+  jsonLd.description = event.blurb;
+}
 
 if (event.end) {
   jsonLd.endDate = event.end;
@@ -90,7 +93,7 @@ if (event.end) {
         ) : null
       }
     </dl>
-    <p class="blurb">{event.blurb}</p>
+    {event.blurb ? <p class="blurb">{event.blurb}</p> : null}
     {
       event.url ? (
         <a class="source" href={event.url}>
