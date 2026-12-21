@@ -15,5 +15,5 @@ const time = formatTimeRange(event);
   <a class="title" href={`/event/${event.slug}`}>{event.title}</a>
   <span class="meta">{event.venue}</span>
   <span class="city">{event.city}</span>
-  <span class="cost">{event.cost}</span>
+  {event.cost ? <span class="cost">{event.cost}</span> : null}
 </li>
