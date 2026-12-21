@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EventRow from '../components/EventRow.astro';
+import AppPromo from '../components/AppPromo.astro';
+import { catalog, groupByWeekday, toDate, weekEvents } from '../lib/events';
+
+const WEEKEND_DAYS = new Set(['Friday', 'Saturday', 'Sunday']);
+const weekdayLong = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/Los_Angeles',
+  weekday: 'long',
+});
+
+const weekendEvents = weekEvents(catalog.issue).filter((event) =>
+  WEEKEND_DAYS.has(weekdayLong.format(toDate(event.start))),
+);
+const days = groupByWeekday(weekendEvents);
+
+function addCalendarDays(ymd: string, daysToAdd: number): Date {
+  const [year, month, day] = ymd.split('-').map(Number);
+  return new Date(Date.UTC(year, month - 1, day + daysToAdd));
+}
+
+function utcParts(date: Date) {
+  return {
+    weekday: new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', weekday: 'short' }).format(date),
+    month: new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short' }).format(date),
+    day: new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', day: 'numeric' }).format(date),
+    year: date.getUTCFullYear(),
+  };
+}
+
+const friday = addCalendarDays(catalog.issue.weekStart, 4);
+const sunday = addCalendarDays(catalog.issue.weekStart, 6);
+const fri = utcParts(friday);
+const sun = utcParts(sunday);
+const weekendRange = `${fri.weekday} ${fri.month} ${fri.day} to ${sun.weekday} ${sun.month} ${sun.day}, ${sun.year}`;
+
+const description =
+  'Friday through Sunday events in Hermosa Beach, Manhattan Beach, Redondo, El Segundo, and Torrance. This weekend on This Week South Bay.';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'This Weekend in the South Bay',
+  url: 'https://www.thisweeksouthbay.com/this-weekend',
+  description,
+  isPartOf: {
+    '@type': 'WebSite',
+    name: 'This Week South Bay',
+    url: 'https://www.thisweeksouthbay.com/',
+  },
+};
+---
+
+<Layout
+  title="This Weekend in the South Bay | Hermosa, MB, Redondo"
+  description={description}
+  current="weekend"
+  canonicalPath="/this-weekend"
+  jsonLd={jsonLd}
+>
+  <header class="masthead">
+    <h1 class="kicker">This weekend in the South Bay</h1>
+    <p class="cities">
+      Hermosa · Manhattan Beach · Redondo · El Segundo · Torrance
+    </p>
+    <p class="issue">{weekendRange}</p>
+    <p class="line"><a href="/">Full week board</a></p>
+  </header>
+
+  <AppPromo />
+
+  {
+    days.length === 0 ? (
+      <article class="spare">
+        <p>Board is filling.</p>
+      </article>
+    ) : (
+      days.map((day) => (
+        <section class="day">
+          <h2 class="day-label">{day.label}</h2>
+          <ol class="list">
+            {day.events.map((event) => (
+              <EventRow event={event} />
+            ))}
+          </ol>
+        </section>
+      ))
+    )
+  }
+</Layout>

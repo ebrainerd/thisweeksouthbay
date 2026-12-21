@@ -8,7 +8,7 @@ import Analytics from '@vercel/analytics/astro';
 interface Props {
   title: string;
   description?: string;
-  current: 'week' | 'next' | 'last' | 'ahead' | 'about' | 'contact' | 'event' | 'city';
+  current: 'week' | 'next' | 'last' | 'ahead' | 'weekend' | 'nye' | 'about' | 'contact' | 'event' | 'city';
   canonicalPath?: string;
   ogType?: string;
   jsonLd?: object | object[] | null;
@@ -73,8 +73,10 @@ const canonicalUrl = path === '/' ? `${SITE}/` : `${SITE}${path}`;
           <a class="wordmark" href="/">This Week</a>
           <nav class="nav" aria-label="Site">
             <a href="/" aria-current={current === 'week' ? 'page' : undefined}>This Week</a>
+            <a href="/this-weekend" aria-current={current === 'weekend' ? 'page' : undefined}>This Weekend</a>
             <a href="/next-week" aria-current={current === 'next' ? 'page' : undefined}>Next Week</a>
             <a href="/last-week" aria-current={current === 'last' ? 'page' : undefined}>Last Week</a>
+            <a href="/new-years-south-bay" aria-current={current === 'nye' ? 'page' : undefined}>New Year's</a>
             <a href="/about" aria-current={current === 'about' ? 'page' : undefined}>About</a>
             <a href="/contact" aria-current={current === 'contact' ? 'page' : undefined}>Contact</a>
           </nav>
@@ -93,5 +95,52 @@ const canonicalUrl = path === '/' ? `${SITE}/` : `${SITE}${path}`;
         </p>
       </footer>
     </div>
+    <script is:inline>
+      (() => {
+        try {
+          const host = location.hostname;
+          if (host === 'localhost' || host === '127.0.0.1') return;
+          if (navigator.webdriver) return;
+          const params = new URLSearchParams(location.search);
+          let referrer = document.referrer || '';
+          if (referrer) {
+            try {
+              const refHost = new URL(referrer).hostname;
+              if (
+                refHost === host ||
+                refHost === 'thisweeksouthbay.com' ||
+                refHost === 'www.thisweeksouthbay.com'
+              ) {
+                referrer = '';
+              }
+            } catch (_) {
+              referrer = '';
+            }
+          }
+          const payload = {
+            path: location.pathname || '/',
+            utm_source: params.get('utm_source') || '',
+            utm_medium: params.get('utm_medium') || '',
+            utm_campaign: params.get('utm_campaign') || '',
+            utm_content: params.get('utm_content') || '',
+            utm_term: params.get('utm_term') || '',
+            referrer,
+          };
+          const body = JSON.stringify(payload);
+          const blob = new Blob([body], { type: 'application/json' });
+          const sent = navigator.sendBeacon
+            ? navigator.sendBeacon('/api/t', blob)
+            : false;
+          if (!sent) {
+            fetch('/api/t', {
+              method: 'POST',
+              body,
+              headers: { 'Content-Type': 'application/json' },
+              keepalive: true,
+            }).catch(() => {});
+          }
+        } catch (_) {}
+      })();
+    </script>
   </body>
 </html>
