@@ -12605,6 +12605,49 @@
       "audience": "Anyone",
       "url": "https://diversionsfinearts.com/",
       "blurb": ""
+    },
+    {
+      "slug": "jon-franco-smog-city-west-2026-12-26",
+      "title": "Live Music: Jon Franco",
+      "start": "2026-12-26T18:00:00-08:00",
+      "end": "2026-12-26T21:00:00-08:00",
+      "city": "Torrance",
+      "venue": "Smog City West",
+      "address": "22755 Hawthorne Blvd, Torrance, CA 90505",
+      "category": "Music",
+      "cost": "",
+      "audience": "Anyone",
+      "url": "https://www.smogcitybrewing.com/west",
+      "blurb": ""
+    },
+    {
+      "slug": "boogie-into-2027-ht-grill-2026-12-31",
+      "title": "Boogie Into 2027 at H.T. Grill",
+      "start": "2026-12-31T16:00:00-08:00",
+      "end": null,
+      "city": "Redondo",
+      "venue": "H.T. Grill",
+      "address": "1701 S Catalina Ave, Redondo Beach, CA 90277",
+      "category": "Other",
+      "cost": "$90",
+      "audience": "Adults",
+      "url": "https://htgrill.com/",
+      "blurb": "",
+      "timeLabel": "4pm to close"
+    },
+    {
+      "slug": "magic-the-gathering-night-smog-city-2027-01-28",
+      "title": "Magic: The Gathering Night",
+      "start": "2027-01-28T18:00:00-08:00",
+      "end": "2027-01-28T21:00:00-08:00",
+      "city": "Torrance",
+      "venue": "Smog City Brewery & Taproom",
+      "address": "1901 Del Amo Blvd, Torrance, CA 90501",
+      "category": "Other",
+      "cost": "",
+      "audience": "Anyone",
+      "url": "https://www.smogcitybrewing.com/torrance",
+      "blurb": ""
     }
   ],
   "lastIssue": {
