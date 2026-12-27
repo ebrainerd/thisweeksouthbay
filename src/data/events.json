@@ -9796,7 +9796,7 @@
       "venue": "Deep End Live",
       "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
       "category": "Music",
-      "cost": "$18.15 to $42.15",
+      "cost": "$24.15 to $48.15",
       "audience": "Adults",
       "url": "https://deependlive.com/",
       "blurb": ""
@@ -12647,6 +12647,20 @@
       "cost": "",
       "audience": "Anyone",
       "url": "https://www.smogcitybrewing.com/torrance",
+      "blurb": ""
+    },
+    {
+      "slug": "king-harbor-nye-fireworks-2026-12-31",
+      "title": "King Harbor's New Year's Eve Fireworks Spectacular",
+      "start": "2026-12-31T21:00:00-08:00",
+      "end": "2026-12-31T21:15:00-08:00",
+      "city": "Redondo",
+      "venue": "King Harbor / Seaside Lagoon",
+      "address": "200 Portofino Way, Redondo Beach, CA 90277",
+      "category": "Other",
+      "cost": "",
+      "audience": "Anyone",
+      "url": "https://www.visitkingharbor.com/event-details/king-harbors-new-years-eve-fireworks-spectacular",
       "blurb": ""
     }
   ],
