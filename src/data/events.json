@@ -11346,7 +11346,7 @@
       "venue": "Lighthouse Cafe",
       "address": "30 Pier Ave, Hermosa Beach, CA 90254",
       "category": "Music",
-      "cost": "$33.85",
+      "cost": "$33.85, sold out",
       "audience": "Adults",
       "url": "https://nye2027lighthouse.eventbrite.com",
       "blurb": "",
@@ -12034,9 +12034,9 @@
       "venue": "Lighthouse Cafe",
       "address": "30 Pier Ave, Hermosa Beach, CA 90254",
       "category": "Music",
-      "cost": "",
+      "cost": "Free",
       "audience": "Adults",
-      "url": "https://www.thelighthousecafe.net",
+      "url": "https://wildshothermosa.eventbrite.com",
       "blurb": ""
     },
     {
