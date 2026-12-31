@@ -41,12 +41,18 @@ export type SearchFaq = {
   source_urls?: string[];
 };
 
+export type SearchNotice = {
+  text: string;
+  href: string;
+};
+
 export type SearchPage = {
   slug: string;
   title: string;
   meta: string;
   h1: string;
   intro: string;
+  notice?: SearchNotice;
   start_date: string;
   end_date: string;
   date_label: string;
