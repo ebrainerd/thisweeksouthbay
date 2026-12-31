@@ -1,0 +1,166 @@
+---
+import Layout from '../layouts/Layout.astro';
+import AppPromo from './AppPromo.astro';
+import SnapshotEventRow from './SnapshotEventRow.astro';
+import {
+  eventsForDay,
+  getSearchPage,
+  nearbyGroups,
+} from '../lib/searchPages';
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const page = getSearchPage(slug);
+
+if (!page) {
+  throw new Error(`Unknown January search page: ${slug}`);
+}
+
+const multiDay = page.days.length > 1;
+const nearby = nearbyGroups(page);
+const SITE = 'https://www.thisweeksouthbay.com';
+const canonicalUrl = `${SITE}${page.slug}`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      name: page.title,
+      url: canonicalUrl,
+      description: page.meta,
+      isPartOf: {
+        '@type': 'WebSite',
+        name: 'This Week South Bay',
+        url: `${SITE}/`,
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: page.faq.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+};
+---
+
+<Layout
+  title={page.title}
+  description={page.meta}
+  current="search"
+  canonicalPath={page.slug}
+  jsonLd={jsonLd}
+>
+  <header class="masthead">
+    <h1 class="kicker">{page.h1}</h1>
+    <p class="cities">
+      Hermosa · Manhattan Beach · Redondo · El Segundo · Torrance
+    </p>
+    <p class="issue">{page.date_label}</p>
+    <p class="line"><a href="/">This week</a> · <a href="/next-week">Next week</a></p>
+    <p class="search-intro">{page.intro}</p>
+    {
+      multiDay ? (
+        <p class="line">
+          {page.days.map((day, index) => (
+            <>
+              {index > 0 ? ' · ' : ''}
+              <a href={`#${day.anchor}`}>{day.label}</a>
+            </>
+          ))}
+        </p>
+      ) : null
+    }
+  </header>
+
+  <AppPromo />
+
+  {
+    page.days.map((day) => (
+      <section class="day" id={day.anchor}>
+        <h2 class="day-label">{day.label}</h2>
+        <ol class="list">
+          {eventsForDay(page, day).map((event) => (
+            <SnapshotEventRow event={event} />
+          ))}
+        </ol>
+      </section>
+    ))
+  }
+
+  {
+    page.nearby_section && nearby.length > 0 ? (
+      <section class="day nearby-block">
+        <h2 class="day-label">{page.nearby_section.heading}</h2>
+        <p class="nearby-intro">{page.nearby_section.intro}</p>
+        {nearby.map((group) => (
+          <div>
+            {nearby.length > 1 ? <h3 class="day-label">{group.label}</h3> : null}
+            <ol class="list">
+              {group.events.map((event) => (
+                <SnapshotEventRow event={event} />
+              ))}
+            </ol>
+          </div>
+        ))}
+      </section>
+    ) : null
+  }
+
+  <section class="spare faq">
+    <h2 class="day-label">Questions</h2>
+    {
+      page.faq.map((item) => (
+        <div>
+          <h3>{item.question}</h3>
+          <p>{item.answer}</p>
+        </div>
+      ))
+    }
+  </section>
+
+  <section class="jan-block">
+    <h2 class="day-label">More South Bay events</h2>
+    <p class="line">
+      {page.internal_links.map((item, index) => (
+        <>
+          {index > 0 ? ' · ' : ''}
+          <a href={item.href}>{item.label}</a>
+        </>
+      ))}
+    </p>
+  </section>
+</Layout>
+
+<style>
+  .search-intro {
+    margin: 1.15rem 0 0;
+    max-width: 40rem;
+  }
+
+  .nearby-intro {
+    margin: 0 0 0.85rem;
+    max-width: 40rem;
+    color: var(--muted);
+  }
+
+  .faq h3 {
+    margin: 1.15rem 0 0.35rem;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .faq p {
+    margin: 0;
+    max-width: 40rem;
+  }
+</style>

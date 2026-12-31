@@ -1,0 +1,14 @@
+---
+import JanuaryBoard from '../components/JanuaryBoard.astro';
+import { searchPageSlugs } from '../lib/searchPages';
+
+export function getStaticPaths() {
+  return searchPageSlugs().map((slug) => ({
+    params: { janSlug: slug.replace(/^\//, '') },
+  }));
+}
+
+const slug = `/${Astro.params.janSlug}`;
+---
+
+<JanuaryBoard slug={slug} />

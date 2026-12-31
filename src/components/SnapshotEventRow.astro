@@ -1,0 +1,24 @@
+---
+import { catalog } from '../lib/events';
+import type { SnapshotEvent } from '../lib/searchPages';
+
+interface Props {
+  event: SnapshotEvent;
+}
+
+const { event } = Astro.props;
+const eventPages = new Set(catalog.events.map((item) => `/event/${item.slug}`));
+const href =
+  event.event_path && eventPages.has(event.event_path) ? event.event_path : event.source_url;
+const external = href.startsWith('http');
+---
+
+<li class="row">
+  {event.time ? <span class="time">{event.time}</span> : null}
+  <a class="title" href={href} rel={external ? 'noopener noreferrer' : undefined}>
+    {event.name}
+  </a>
+  <span class="meta">{event.venue}</span>
+  <span class="city">{event.city_short}</span>
+  {event.price ? <span class="cost">{event.price}</span> : null}
+</li>

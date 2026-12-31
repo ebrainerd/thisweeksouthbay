@@ -1,0 +1,24 @@
+---
+interface Props {
+  heading?: string;
+  links: { href: string; label: string }[];
+}
+
+const { heading = 'January in the South Bay', links } = Astro.props;
+---
+
+{
+  links.length > 0 ? (
+    <section class="jan-block">
+      <h2 class="day-label">{heading}</h2>
+      <p class="line">
+        {links.map((item, index) => (
+          <>
+            {index > 0 ? ' · ' : ''}
+            <a href={item.href}>{item.label}</a>
+          </>
+        ))}
+      </p>
+    </section>
+  ) : null
+}

@@ -2,7 +2,9 @@
 import Layout from '../../layouts/Layout.astro';
 import EventRow from '../../components/EventRow.astro';
 import AppPromo from '../../components/AppPromo.astro';
+import JanuaryLinks from '../../components/JanuaryLinks.astro';
 import { catalog, groupByWeekday, weekEvents, type Issue } from '../../lib/events';
+import { januaryLinksForWeek } from '../../lib/searchPages';
 
 export function getStaticPaths() {
   return [
@@ -98,6 +100,8 @@ const empty = role === 'last' ? 'No listings archived for that week.' : 'Board i
   </header>
 
   {role === 'last' ? null : <AppPromo />}
+
+  <JanuaryLinks heading="January in the South Bay" links={januaryLinksForWeek(issue.weekStart)} />
 
   {
     days.length === 0 ? (

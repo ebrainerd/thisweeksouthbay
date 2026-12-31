@@ -1,7 +1,9 @@
 ---
 import EventRow from './EventRow.astro';
 import EmailCapture from './EmailCapture.astro';
+import JanuaryLinks from './JanuaryLinks.astro';
 import { catalog, cityWeekEvents, groupByWeekday, weekEvents } from '../lib/events';
+import { januaryLinksForCity } from '../lib/searchPages';
 
 export type CityHub = {
   slug: string;
@@ -68,6 +70,7 @@ const neighbors: CityHub[] = [
 ].filter((n) => n.slug !== hub.slug);
 
 const nextCity = weekEvents(catalog.nextIssue).filter((e) => e.city === hub.city);
+const januaryLinks = januaryLinksForCity(hub.city, hub.label);
 ---
 
 <header class="masthead">
@@ -114,6 +117,8 @@ const nextCity = weekEvents(catalog.nextIssue).filter((e) => e.city === hub.city
     }
   </p>
 </section>
+
+<JanuaryLinks links={januaryLinks} />
 
 <section class="spare">
   <h2 class="day-label">South Bay neighbors</h2>

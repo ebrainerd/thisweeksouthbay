@@ -3,8 +3,10 @@ import Layout from '../layouts/Layout.astro';
 import EventRow from '../components/EventRow.astro';
 import AppPromo from '../components/AppPromo.astro';
 import { catalog, groupByWeekday, weekEvents } from '../lib/events';
+import { januaryLinksForWeek } from '../lib/searchPages';
 
 const days = groupByWeekday(weekEvents(catalog.nextIssue));
+const januaryLinks = januaryLinksForWeek(catalog.nextIssue.weekStart);
 const description =
   'Plan ahead: upcoming nights out next week across Hermosa Beach, Manhattan Beach, Redondo, El Segundo, and Torrance. Board fills daily. Monday email at 7am.';
 ---
@@ -21,6 +23,18 @@ const description =
       Hermosa · Manhattan Beach · Redondo · El Segundo · Torrance
     </p>
     <p class="issue">{catalog.nextIssue.label}</p>
+    {
+      januaryLinks.length > 0 ? (
+        <p class="line">
+          {januaryLinks.map((item, index) => (
+            <>
+              {index > 0 ? ' · ' : ''}
+              <a href={item.href}>{item.label}</a>
+            </>
+          ))}
+        </p>
+      ) : null
+    }
   </header>
 
   <AppPromo />
