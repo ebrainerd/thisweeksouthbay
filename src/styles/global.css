@@ -301,6 +301,11 @@ h1.kicker {
   max-width: 26rem;
 }
 
+.jan-block {
+  padding-top: 2.4rem;
+  padding-bottom: 1.6rem;
+}
+
 .spare h1 {
   margin: 0 0 1.4rem;
   font-size: clamp(1.7rem, 6vw, 2.4rem);

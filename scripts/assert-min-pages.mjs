@@ -6,7 +6,7 @@
 import { readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 
-const MIN_HTML_PAGES = 40;
+const MIN_HTML_PAGES = 50;
 const DIST = path.resolve('dist');
 
 async function walk(dir) {
@@ -32,8 +32,8 @@ async function walk(dir) {
 const pages = await walk(DIST);
 if (pages.length < MIN_HTML_PAGES) {
   console.error(
-    `assert-min-pages: FAIL — found ${pages.length} HTML pages in dist/ (need >= ${MIN_HTML_PAGES}). Refusing thin build.`
+    `assert-min-pages: FAIL: found ${pages.length} HTML pages in dist/ (need >= ${MIN_HTML_PAGES}). Refusing thin build.`
   );
   process.exit(1);
 }
-console.log(`assert-min-pages: OK — ${pages.length} HTML pages (>= ${MIN_HTML_PAGES}).`);
+console.log(`assert-min-pages: OK: ${pages.length} HTML pages (>= ${MIN_HTML_PAGES}).`);

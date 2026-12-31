@@ -1,0 +1,4018 @@
+{
+  "site": "https://www.thisweeksouthbay.com",
+  "timezone": "America/Los_Angeles",
+  "researched_on": "2026-12-31",
+  "pages": [
+    {
+      "priority": 1,
+      "slug": "/new-years-day-south-bay",
+      "canonical": "https://www.thisweeksouthbay.com/new-years-day-south-bay",
+      "file": "01-new-years-day-south-bay.md",
+      "title": "New Year's Day 2027 in the South Bay: Things to Do",
+      "meta": "New Year's Day 2027 events and open restaurants in Hermosa, Manhattan Beach, Redondo Beach, Torrance, and Palos Verdes, plus a nearby ocean plunge.",
+      "h1": "New Year's Day 2027 in the South Bay",
+      "intro": "On Friday, January 1, 2027, you can hear live music at Lighthouse Cafe in Hermosa or walk through Tinker Bell's Neverland in Palos Verdes. This list covers New Year's Day in Hermosa Beach, Manhattan Beach, Redondo Beach, and Torrance, along with the annual ocean swim in nearby San Pedro.",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "date_label": "Fri Jan 1, 2027",
+      "target_queries": [
+        "new years day south bay",
+        "things to do new years day redondo beach",
+        "things to do new years day manhattan beach",
+        "things to do new years day torrance",
+        "polar bear plunge south bay"
+      ],
+      "days": [
+        {
+          "date": "2027-01-01",
+          "label": "New Year's Day, Fri Jan 1",
+          "anchor": "day-2027-01-01",
+          "event_ids": [
+            "open-on-new-years-day-hofs-hut-hofs-hut-2027-01-01",
+            "retrofit-lighthouse-2027-01-01",
+            "new-years-day-dinner-love-and-salt-love-and-salt-2027-01-01",
+            "pet-the-dog-lighthouse-2027-01-01",
+            "tinker-bells-neverland-scbg-2027-01-01",
+            "jake-hitt-reggae-country-hits-project-barley-2027-01-01",
+            "earth-wind-fire-ojays-tribute-view-2027-01-01",
+            "la-winter-lighthouse-2027-01-01",
+            "dj-black-sheep-lighthouse-2027-01-01"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "open-on-new-years-day-hofs-hut-hofs-hut-2027-01-01",
+          "name": "Open on New Year's Day: Hof's Hut",
+          "venue": "Hof's Hut",
+          "city": "Torrance",
+          "date": "2027-01-01",
+          "time": "7am-10pm",
+          "price": null,
+          "source_url": "https://www.hofshut.com/locations",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.hofshut.com/locations",
+          "nearby": false,
+          "type": "open_venue",
+          "city_short": "Torrance"
+        },
+        {
+          "id": "retrofit-lighthouse-2027-01-01",
+          "name": "Retrofit",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "2pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/retrofit-lighthouse-2027-01-01",
+          "link": "/event/retrofit-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "new-years-day-dinner-love-and-salt-love-and-salt-2027-01-01",
+          "name": "New Year's Day dinner: Love & Salt",
+          "venue": "Love & Salt",
+          "city": "Manhattan Beach",
+          "date": "2027-01-01",
+          "time": "4:30pm-9:30pm",
+          "price": null,
+          "source_url": "https://www.loveandsaltla.com/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.loveandsaltla.com/",
+          "nearby": false,
+          "type": "open_venue",
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "pet-the-dog-lighthouse-2027-01-01",
+          "name": "Pet The Dog",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "5:30pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/pet-the-dog-lighthouse-2027-01-01",
+          "link": "/event/pet-the-dog-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "tinker-bells-neverland-scbg-2027-01-01",
+          "name": "Tinker Bell's Neverland: An Illuminated Adventure",
+          "venue": "South Coast Botanic Garden",
+          "city": "Palos Verdes",
+          "date": "2027-01-01",
+          "time": "5:30pm-8:30pm",
+          "price": null,
+          "source_url": "https://tinkerbellsneverland.com/los-angeles/",
+          "has_site_event_page": true,
+          "event_path": "/event/tinker-bells-neverland-scbg-2027-01-01",
+          "link": "/event/tinker-bells-neverland-scbg-2027-01-01",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "jake-hitt-reggae-country-hits-project-barley-2027-01-01",
+          "name": "Jake Hitt (Reggae/Country/Hits)",
+          "venue": "Project Barley",
+          "city": "Redondo Beach",
+          "date": "2027-01-01",
+          "time": "7pm",
+          "price": null,
+          "source_url": "https://projectbarley.com/events/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://projectbarley.com/events/",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "earth-wind-fire-ojays-tribute-view-2027-01-01",
+          "name": "Earth, Wind & Fire & The O'Jays Tribute",
+          "venue": "View Music Bar",
+          "city": "Torrance",
+          "date": "2027-01-01",
+          "time": "8pm to midnight",
+          "price": null,
+          "source_url": "https://www.viewmusicbar.live/events/earth-wind-fire-the-ojays-tribute",
+          "has_site_event_page": true,
+          "event_path": "/event/earth-wind-fire-ojays-tribute-view-2027-01-01",
+          "link": "/event/earth-wind-fire-ojays-tribute-view-2027-01-01",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "la-winter-lighthouse-2027-01-01",
+          "name": "LA Winter",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/la-winter-lighthouse-2027-01-01",
+          "link": "/event/la-winter-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "dj-black-sheep-lighthouse-2027-01-01",
+          "name": "DJ Black Sheep",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/dj-black-sheep-lighthouse-2027-01-01",
+          "link": "/event/dj-black-sheep-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "cabrillo-beach-polar-bears-new-years-day-swim-cabrillo-beach-2027-01-01",
+          "name": "Cabrillo Beach Polar Bears New Year's Day Swim",
+          "venue": "Cabrillo Beach",
+          "city": "San Pedro",
+          "date": "2027-01-01",
+          "time": "12pm",
+          "price": null,
+          "source_url": "https://www.dailybreeze.com/2026/12/28/rain-or-shine-san-pedro-polar-bears-are-ready-to-take-the-plunge-on-new-years-day/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.dailybreeze.com/2026/12/28/rain-or-shine-san-pedro-polar-bears-are-ready-to-take-the-plunge-on-new-years-day/",
+          "nearby": true,
+          "source_type": "news_report",
+          "additional_source_urls": [
+            "https://cabrillobeachpolarbears.com/"
+          ],
+          "city_short": "San Pedro"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is there a polar bear plunge in the South Bay on New Year's Day?",
+          "answer": "The nearby New Year's Day swim is at Cabrillo Beach in San Pedro, where the Cabrillo Beach Polar Bears hold their annual swim at noon on Friday, January 1, 2027, with a ceremony at 11:30am. Closer to home, the CT3 Foundation Polar Plunge at Manhattan Beach Pier is later in the winter, on Saturday, February 6, 2027.",
+          "source_urls": [
+            "https://www.dailybreeze.com/2026/12/28/rain-or-shine-san-pedro-polar-bears-are-ready-to-take-the-plunge-on-new-years-day/",
+            "https://cabrillobeachpolarbears.com/",
+            "https://e.givesmart.com/events/QZl/"
+          ]
+        },
+        {
+          "question": "Where can I get brunch on New Year's Day in the South Bay?",
+          "answer": "Hof's Hut in Torrance is open from 7am to 10pm on January 1, 2027.",
+          "source_urls": [
+            "https://www.hofshut.com/locations"
+          ]
+        },
+        {
+          "question": "What's closed in the South Bay on New Year's Day?",
+          "answer": "The Hermosa Beach Community Center and Madrona Marsh Nature Center in Torrance are closed on January 1, 2027. Madrona Marsh's free Saturday nature walks run on January 2 and every Saturday after that in January.",
+          "source_urls": [
+            "https://www.hermosabeach.gov/Home/Components/Calendar/Event/10838/20",
+            "https://www.friendsofmadronamarsh.com/events/closed-for-holiday-8/",
+            "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-02/"
+          ]
+        },
+        {
+          "question": "Where can I hear live music on New Year's Day?",
+          "answer": "Lighthouse Cafe in Hermosa lists Retrofit at 2pm, Pet The Dog at 5:30pm, LA Winter at 8pm, and DJ Black Sheep at midnight. Project Barley in Redondo Beach has Jake Hitt at 7pm, and View Music Bar in Torrance has an Earth, Wind & Fire and O'Jays tribute from 8pm to midnight.",
+          "source_urls": [
+            "https://www.thelighthousecafe.net/",
+            "https://projectbarley.com/events/",
+            "https://www.viewmusicbar.live/events/earth-wind-fire-the-ojays-tribute"
+          ]
+        }
+      ],
+      "internal_links": [
+        {
+          "href": "/south-bay-weekend-jan-1-3-2027",
+          "label": "South Bay weekend, Jan 1-3",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-8-10-2027",
+          "label": "South Bay weekend, Jan 8-10",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-15-18-2027",
+          "label": "Full South Bay weekend, Jan 15-18",
+          "type": "search_page"
+        },
+        {
+          "href": "/mlk-weekend-south-bay",
+          "label": "MLK weekend 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-22-24-2027",
+          "label": "South Bay weekend, Jan 22-24",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-29-31-2027",
+          "label": "South Bay weekend, Jan 29-31",
+          "type": "search_page"
+        },
+        {
+          "href": "/",
+          "label": "This week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/this-weekend",
+          "label": "This weekend in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/next-week",
+          "label": "Next week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/week/2026-12-28",
+          "label": "Full week starting Dec 28",
+          "type": "board"
+        },
+        {
+          "href": "/new-years-south-bay",
+          "label": "New Year's Eve and New Year's Day in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/hermosa-beach",
+          "label": "Hermosa Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/manhattan-beach",
+          "label": "Manhattan Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/redondo-beach",
+          "label": "Redondo Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/torrance",
+          "label": "Torrance events",
+          "type": "city"
+        }
+      ],
+      "nearby_section": {
+        "heading": "Nearby in San Pedro",
+        "intro": "Outside the five main cities covered by This Week South Bay.",
+        "event_ids": [
+          "cabrillo-beach-polar-bears-new-years-day-swim-cabrillo-beach-2027-01-01"
+        ]
+      }
+    },
+    {
+      "priority": 2,
+      "slug": "/south-bay-weekend-jan-1-3-2027",
+      "canonical": "https://www.thisweeksouthbay.com/south-bay-weekend-jan-1-3-2027",
+      "file": "02-south-bay-weekend-jan-1-3-2027.md",
+      "title": "South Bay Weekend Events: Jan 1-3, 2027",
+      "meta": "Things to do in the South Bay, January 1-3, 2027: live music, comedy, nature walks, art, and the final nights of Tinker Bell's Neverland.",
+      "h1": "Things to do in the South Bay, January 1-3, 2027",
+      "intro": "The first weekend of 2027 begins on New Year's Day and runs through Sunday, January 3. Saturday brings a guided nature walk in Palos Verdes and a New Year's party at Henderson Library in Torrance, and Tinker Bell's Neverland at South Coast Botanic Garden ends its run this weekend.",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Fri Jan 1 to Sun Jan 3, 2027",
+      "target_queries": [
+        "things to do this weekend south bay",
+        "south bay events january 2027",
+        "things to do this weekend hermosa beach january 2027",
+        "things to do this weekend torrance january 2027"
+      ],
+      "days": [
+        {
+          "date": "2027-01-01",
+          "label": "New Year's Day, Fri Jan 1",
+          "anchor": "day-2027-01-01",
+          "event_ids": [
+            "open-on-new-years-day-hofs-hut-hofs-hut-2027-01-01",
+            "retrofit-lighthouse-2027-01-01",
+            "new-years-day-dinner-love-and-salt-love-and-salt-2027-01-01",
+            "pet-the-dog-lighthouse-2027-01-01",
+            "tinker-bells-neverland-scbg-2027-01-01",
+            "jake-hitt-reggae-country-hits-project-barley-2027-01-01",
+            "earth-wind-fire-ojays-tribute-view-2027-01-01",
+            "la-winter-lighthouse-2027-01-01",
+            "dj-black-sheep-lighthouse-2027-01-01"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "label": "Sat Jan 2",
+          "anchor": "day-2027-01-02",
+          "event_ids": [
+            "outdoor-volunteer-day-abalone-cove-2027-01-02",
+            "nature-walk-madrona-marsh-nature-center-2027-01-02",
+            "1st-saturday-guided-nature-walk-george-f-2027-01-02",
+            "spicy-jukebox-lighthouse-cafe-2027-01-02",
+            "new-years-party-henderson-library-2027-01-02",
+            "pet-the-dog-americana-project-barley-2027-01-02",
+            "couch-wind-quintet-first-lutheran-2027-01-02",
+            "joes-band-lighthouse-2027-01-02",
+            "tinker-bells-neverland-scbg-2027-01-02",
+            "derick-leduke-project-barley-2027-01-02",
+            "10-comics-show-cmc-2027-01-02",
+            "becoming-a-hero-emo-pop-lighthouse-cafe-2027-01-02",
+            "night-swim-deep-end-2027-01-02",
+            "dj-flavia-lighthouse-cafe-2027-01-02"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "label": "Sun Jan 3",
+          "anchor": "day-2027-01-03",
+          "event_ids": [
+            "jazz-brunch-w-lia-booth-lighthouse-cafe-2027-01-03",
+            "winter-solstice-closing-diversions-2027-01-03",
+            "let-there-be-songs-project-barley-2027-01-03",
+            "m-80s-lighthouse-2027-01-03",
+            "tinker-bells-neverland-scbg-2027-01-03",
+            "wais-reggae-lighthouse-cafe-2027-01-03",
+            "jay-leno-cmc-2027-01-03"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "open-on-new-years-day-hofs-hut-hofs-hut-2027-01-01",
+          "name": "Open on New Year's Day: Hof's Hut",
+          "venue": "Hof's Hut",
+          "city": "Torrance",
+          "date": "2027-01-01",
+          "time": "7am-10pm",
+          "price": null,
+          "source_url": "https://www.hofshut.com/locations",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.hofshut.com/locations",
+          "nearby": false,
+          "type": "open_venue",
+          "city_short": "Torrance"
+        },
+        {
+          "id": "retrofit-lighthouse-2027-01-01",
+          "name": "Retrofit",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "2pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/retrofit-lighthouse-2027-01-01",
+          "link": "/event/retrofit-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "new-years-day-dinner-love-and-salt-love-and-salt-2027-01-01",
+          "name": "New Year's Day dinner: Love & Salt",
+          "venue": "Love & Salt",
+          "city": "Manhattan Beach",
+          "date": "2027-01-01",
+          "time": "4:30pm-9:30pm",
+          "price": null,
+          "source_url": "https://www.loveandsaltla.com/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.loveandsaltla.com/",
+          "nearby": false,
+          "type": "open_venue",
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "pet-the-dog-lighthouse-2027-01-01",
+          "name": "Pet The Dog",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "5:30pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/pet-the-dog-lighthouse-2027-01-01",
+          "link": "/event/pet-the-dog-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "tinker-bells-neverland-scbg-2027-01-01",
+          "name": "Tinker Bell's Neverland: An Illuminated Adventure",
+          "venue": "South Coast Botanic Garden",
+          "city": "Palos Verdes",
+          "date": "2027-01-01",
+          "time": "5:30pm-8:30pm",
+          "price": null,
+          "source_url": "https://tinkerbellsneverland.com/los-angeles/",
+          "has_site_event_page": true,
+          "event_path": "/event/tinker-bells-neverland-scbg-2027-01-01",
+          "link": "/event/tinker-bells-neverland-scbg-2027-01-01",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "jake-hitt-reggae-country-hits-project-barley-2027-01-01",
+          "name": "Jake Hitt (Reggae/Country/Hits)",
+          "venue": "Project Barley",
+          "city": "Redondo Beach",
+          "date": "2027-01-01",
+          "time": "7pm",
+          "price": null,
+          "source_url": "https://projectbarley.com/events/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://projectbarley.com/events/",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "earth-wind-fire-ojays-tribute-view-2027-01-01",
+          "name": "Earth, Wind & Fire & The O'Jays Tribute",
+          "venue": "View Music Bar",
+          "city": "Torrance",
+          "date": "2027-01-01",
+          "time": "8pm to midnight",
+          "price": null,
+          "source_url": "https://www.viewmusicbar.live/events/earth-wind-fire-the-ojays-tribute",
+          "has_site_event_page": true,
+          "event_path": "/event/earth-wind-fire-ojays-tribute-view-2027-01-01",
+          "link": "/event/earth-wind-fire-ojays-tribute-view-2027-01-01",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "la-winter-lighthouse-2027-01-01",
+          "name": "LA Winter",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/la-winter-lighthouse-2027-01-01",
+          "link": "/event/la-winter-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "dj-black-sheep-lighthouse-2027-01-01",
+          "name": "DJ Black Sheep",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-01",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net",
+          "has_site_event_page": true,
+          "event_path": "/event/dj-black-sheep-lighthouse-2027-01-01",
+          "link": "/event/dj-black-sheep-lighthouse-2027-01-01",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "outdoor-volunteer-day-abalone-cove-2027-01-02",
+          "name": "Outdoor Volunteer Day at Abalone Cove Reserve",
+          "venue": "Abalone Cove Reserve",
+          "city": "Palos Verdes",
+          "date": "2027-01-02",
+          "time": "9:15am-12:15pm",
+          "price": null,
+          "source_url": "https://pvplc.org/events/outdoor-volunteer-day-at-abalone-cove-reserve01-02/?occurrence=2027-01-02",
+          "has_site_event_page": true,
+          "event_path": "/event/outdoor-volunteer-day-abalone-cove-2027-01-02",
+          "link": "/event/outdoor-volunteer-day-abalone-cove-2027-01-02",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "nature-walk-madrona-marsh-nature-center-2027-01-02",
+          "name": "Nature Walk",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-02",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-02/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-02/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "1st-saturday-guided-nature-walk-george-f-2027-01-02",
+          "name": "1st Saturday Guided Nature Walk",
+          "venue": "George F Canyon Nature Preserve (Stein Hale trailhead)",
+          "city": "Palos Verdes",
+          "date": "2027-01-02",
+          "time": "10:30am",
+          "price": null,
+          "source_url": "https://pvplc.org/events/1st-saturday-guided-nature-walk/?occurrence=2027-01-02",
+          "has_site_event_page": true,
+          "event_path": "/event/1st-saturday-guided-nature-walk-george-f-2027-01-02",
+          "link": "/event/1st-saturday-guided-nature-walk-george-f-2027-01-02",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "spicy-jukebox-lighthouse-cafe-2027-01-02",
+          "name": "Spicy Jukebox",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-02",
+          "time": "12pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "new-years-party-henderson-library-2027-01-02",
+          "name": "New Year's Party",
+          "venue": "Henderson Library",
+          "city": "Torrance",
+          "date": "2027-01-02",
+          "time": "2pm",
+          "price": null,
+          "source_url": "https://www.library.torranceca.gov/Home/Components/Calendar/Event/45079/320",
+          "has_site_event_page": true,
+          "event_path": "/event/new-years-party-henderson-library-2027-01-02",
+          "link": "/event/new-years-party-henderson-library-2027-01-02",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "pet-the-dog-americana-project-barley-2027-01-02",
+          "name": "Pet The Dog (Americana)",
+          "venue": "Project Barley",
+          "city": "Redondo Beach",
+          "date": "2027-01-02",
+          "time": "2:30pm",
+          "price": null,
+          "source_url": "https://projectbarley.com/events/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://projectbarley.com/events/",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "couch-wind-quintet-first-lutheran-2027-01-02",
+          "name": "Couch Wind Quintet",
+          "venue": "First Lutheran Church & School",
+          "city": "Torrance",
+          "date": "2027-01-02",
+          "time": "3pm",
+          "price": "Free (donations appreciated)",
+          "source_url": "https://palosverdes.com/ClassicalCrossroads/ClassicalInterludes.htm",
+          "has_site_event_page": true,
+          "event_path": "/event/couch-wind-quintet-first-lutheran-2027-01-02",
+          "link": "/event/couch-wind-quintet-first-lutheran-2027-01-02",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "joes-band-lighthouse-2027-01-02",
+          "name": "Joe's Band",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-02",
+          "time": "4pm",
+          "price": "Free (limited tickets)",
+          "source_url": "https://joesbandsaturday.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/joes-band-lighthouse-2027-01-02",
+          "link": "/event/joes-band-lighthouse-2027-01-02",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "tinker-bells-neverland-scbg-2027-01-02",
+          "name": "Tinker Bell's Neverland: An Illuminated Adventure",
+          "venue": "South Coast Botanic Garden",
+          "city": "Palos Verdes",
+          "date": "2027-01-02",
+          "time": "5:30pm-8:30pm",
+          "price": null,
+          "source_url": "https://tinkerbellsneverland.com/los-angeles/",
+          "has_site_event_page": true,
+          "event_path": "/event/tinker-bells-neverland-scbg-2027-01-02",
+          "link": "/event/tinker-bells-neverland-scbg-2027-01-02",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "derick-leduke-project-barley-2027-01-02",
+          "name": "Derick Leduke",
+          "venue": "Project Barley",
+          "city": "Redondo Beach",
+          "date": "2027-01-02",
+          "time": "7pm",
+          "price": null,
+          "source_url": "https://projectbarley.com/events/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://projectbarley.com/events/",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-02",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-02",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-02",
+          "link": "/event/10-comics-show-cmc-2027-01-02",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "becoming-a-hero-emo-pop-lighthouse-cafe-2027-01-02",
+          "name": "Becoming a Hero (Emo pop)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-02",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "night-swim-deep-end-2027-01-02",
+          "name": "Night Swim feat. Kyle Zuck, Cptnfunk, Zalo, Vaggeli, Jason Kenniston, Steve Azir & Jungle Groove",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-02",
+          "time": "Doors 8pm, show 8:30pm",
+          "price": "$15.75 to $30.15",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/night-swim-deep-end-2027-01-02",
+          "link": "/event/night-swim-deep-end-2027-01-02",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "dj-flavia-lighthouse-cafe-2027-01-02",
+          "name": "DJ Flavia",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-02",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jazz-brunch-w-lia-booth-lighthouse-cafe-2027-01-03",
+          "name": "Jazz Brunch w/ Lia Booth",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-03",
+          "time": "10am",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "winter-solstice-closing-diversions-2027-01-03",
+          "name": "Winter Solstice Closing Reception and Artist's Talk",
+          "venue": "Diversions Fine Arts Gallery",
+          "city": "Manhattan Beach",
+          "date": "2027-01-03",
+          "time": "1pm-3pm",
+          "price": null,
+          "source_url": "https://diversionsfinearts.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/winter-solstice-closing-diversions-2027-01-03",
+          "link": "/event/winter-solstice-closing-diversions-2027-01-03",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "let-there-be-songs-project-barley-2027-01-03",
+          "name": "Let There Be Songs",
+          "venue": "Project Barley",
+          "city": "Redondo Beach",
+          "date": "2027-01-03",
+          "time": "2pm",
+          "price": null,
+          "source_url": "https://projectbarley.com/events/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://projectbarley.com/events/",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "m-80s-lighthouse-2027-01-03",
+          "name": "M-80s",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-03",
+          "time": "3pm",
+          "price": "Free (limited tickets)",
+          "source_url": "https://m80sfreeshow.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/m-80s-lighthouse-2027-01-03",
+          "link": "/event/m-80s-lighthouse-2027-01-03",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "tinker-bells-neverland-scbg-2027-01-03",
+          "name": "Tinker Bell's Neverland: An Illuminated Adventure",
+          "venue": "South Coast Botanic Garden",
+          "city": "Palos Verdes",
+          "date": "2027-01-03",
+          "time": "5:30pm-8:30pm",
+          "price": null,
+          "source_url": "https://tinkerbellsneverland.com/los-angeles/",
+          "has_site_event_page": true,
+          "event_path": "/event/tinker-bells-neverland-scbg-2027-01-03",
+          "link": "/event/tinker-bells-neverland-scbg-2027-01-03",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-03",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-03",
+          "time": "6pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jay-leno-cmc-2027-01-03",
+          "name": "Jay Leno",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-03",
+          "time": "Doors 5pm, show 7pm",
+          "price": "$37 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/jay-leno-cmc-2027-01-03",
+          "link": "/event/jay-leno-cmc-2027-01-03",
+          "nearby": false,
+          "city_short": "Hermosa"
+        }
+      ],
+      "faq": [
+        {
+          "question": "What's on for kids this weekend?",
+          "answer": "Henderson Library in Torrance has a New Year's party for its youth program on Saturday, January 2, at 2pm. Tinker Bell's Neverland, an outdoor light trail at South Coast Botanic Garden, is listed for Friday through Sunday from 5:30pm to 8:30pm.",
+          "source_urls": [
+            "https://www.library.torranceca.gov/Home/Components/Calendar/Event/45079/320",
+            "https://tinkerbellsneverland.com/los-angeles/"
+          ]
+        },
+        {
+          "question": "What free events are on this weekend in Hermosa Beach?",
+          "answer": "Lighthouse Cafe in Hermosa has Joe's Band on Saturday at 4pm and M-80s on Sunday at 3pm, both with limited free tickets. On Saturday in Torrance, the Couch Wind Quintet plays a free concert at First Lutheran Church & School at 3pm, with donations appreciated.",
+          "source_urls": [
+            "https://joesbandsaturday.eventbrite.com",
+            "https://m80sfreeshow.eventbrite.com",
+            "https://palosverdes.com/ClassicalCrossroads/ClassicalInterludes.htm"
+          ]
+        },
+        {
+          "question": "Are there outdoor activities this weekend?",
+          "answer": "On Saturday, January 2, Madrona Marsh Nature Center in Torrance has a free nature walk from 10am to noon, and the Palos Verdes Peninsula Land Conservancy leads a guided walk at George F Canyon at 10:30am. The conservancy also has a volunteer restoration morning at Abalone Cove Reserve from 9:15am to 12:15pm.",
+          "source_urls": [
+            "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-02/",
+            "https://pvplc.org/events/1st-saturday-guided-nature-walk/?occurrence=2027-01-02",
+            "https://pvplc.org/events/1st-saturday-guided-nature-walk/?occurrence=2027-01-02",
+            "https://pvplc.org/events/outdoor-volunteer-day-at-abalone-cove-reserve01-02/?occurrence=2027-01-02"
+          ]
+        }
+      ],
+      "internal_links": [
+        {
+          "href": "/new-years-day-south-bay",
+          "label": "New Year's Day 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-8-10-2027",
+          "label": "South Bay weekend, Jan 8-10",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-15-18-2027",
+          "label": "Full South Bay weekend, Jan 15-18",
+          "type": "search_page"
+        },
+        {
+          "href": "/mlk-weekend-south-bay",
+          "label": "MLK weekend 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-22-24-2027",
+          "label": "South Bay weekend, Jan 22-24",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-29-31-2027",
+          "label": "South Bay weekend, Jan 29-31",
+          "type": "search_page"
+        },
+        {
+          "href": "/",
+          "label": "This week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/this-weekend",
+          "label": "This weekend in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/next-week",
+          "label": "Next week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/week/2026-12-28",
+          "label": "Full week starting Dec 28",
+          "type": "board"
+        },
+        {
+          "href": "/new-years-south-bay",
+          "label": "New Year's Eve and New Year's Day in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/hermosa-beach",
+          "label": "Hermosa Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/manhattan-beach",
+          "label": "Manhattan Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/redondo-beach",
+          "label": "Redondo Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/torrance",
+          "label": "Torrance events",
+          "type": "city"
+        }
+      ]
+    },
+    {
+      "priority": 3,
+      "slug": "/mlk-weekend-south-bay",
+      "canonical": "https://www.thisweeksouthbay.com/mlk-weekend-south-bay",
+      "file": "03-mlk-weekend-south-bay.md",
+      "title": "MLK Weekend 2027 in the South Bay: Jan 16-18",
+      "meta": "MLK weekend 2027 in the South Bay, January 16-18: volunteer events, family activities, a nearby MLK parade, and things to do on Monday, January 18.",
+      "h1": "MLK weekend 2027 in the South Bay",
+      "intro": "Martin Luther King Jr. Day falls on Monday, January 18, 2027, making a three-day weekend from Saturday, January 16. Local plans include volunteering and family activities in Torrance and Palos Verdes, the Manhattan Beach Winter Sidewalk Sale, and a day of service and a parade in nearby cities.",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-18",
+      "date_label": "Sat Jan 16 to Mon Jan 18, 2027",
+      "target_queries": [
+        "MLK weekend south bay 2027",
+        "MLK day south bay",
+        "things to do MLK day torrance",
+        "MLK day redondo beach",
+        "MLK day manhattan beach"
+      ],
+      "days": [
+        {
+          "date": "2027-01-16",
+          "label": "Sat Jan 16",
+          "anchor": "day-2027-01-16",
+          "event_ids": [
+            "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-16",
+            "henrietta-basin-walk-henrietta-basin-2027-01-16",
+            "lululemon-bodyrok-the-point-2027-01-16",
+            "nature-walk-madrona-marsh-nature-center-2027-01-16",
+            "discovery-zone-explore-discover-wonder-madrona-marsh-nature-center-2027-01-16",
+            "dream-big-makers-market-enclave-2027-01-16",
+            "portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+            "water-wood-art-show-studio-hermosa-2027-01-16",
+            "star-party-madrona-marsh-2027-01-16"
+          ]
+        },
+        {
+          "date": "2027-01-17",
+          "label": "Sun Jan 17",
+          "anchor": "day-2027-01-17",
+          "event_ids": [
+            "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-17",
+            "jazz-brunch-w-kendra-black-lighthouse-cafe-2027-01-17",
+            "native-plant-garden-volunteer-pvic-2027-01-17",
+            "slack-key-festival-rbpac-2027-01-17",
+            "wais-reggae-lighthouse-cafe-2027-01-17",
+            "tropical-mlk-sunday-showcase-deep-end-2027-01-17"
+          ]
+        },
+        {
+          "date": "2027-01-18",
+          "label": "Martin Luther King Jr. Day, Mon Jan 18",
+          "anchor": "day-2027-01-18",
+          "event_ids": [
+            "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-18",
+            "aau-southern-pacific-grand-prix-series-volleyball-courts-1-pier-avenue-2027-01-18",
+            "wais-reggae-lighthouse-cafe-2027-01-18",
+            "jazz-jam-session-w-jacques-lesure-lighthouse-cafe-2027-01-18"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-16",
+          "name": "Manhattan Beach Winter Sidewalk Sale",
+          "venue": "Downtown Manhattan Beach",
+          "city": "Manhattan Beach",
+          "date": "2027-01-16",
+          "time": "10am-8pm",
+          "price": null,
+          "source_url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "henrietta-basin-walk-henrietta-basin-2027-01-16",
+          "name": "Henrietta Basin Walk",
+          "venue": "Henrietta Basin",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "9am-11am",
+          "price": null,
+          "source_url": "https://www.friendsofmadronamarsh.com/events/henrietta-basin-walk/2027-01-16/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/henrietta-basin-walk/2027-01-16/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "lululemon-bodyrok-the-point-2027-01-16",
+          "name": "On the Move: Lululemon Fitness Classes, BODYROK Pilates",
+          "venue": "The Point",
+          "city": "El Segundo",
+          "date": "2027-01-16",
+          "time": "9am",
+          "price": "Free",
+          "source_url": "https://thepointsb.com/stretch-sweat-and-unwind-with-monthly-lululemon-classes-at-the-point/",
+          "has_site_event_page": true,
+          "event_path": "/event/lululemon-bodyrok-the-point-2027-01-16",
+          "link": "/event/lululemon-bodyrok-the-point-2027-01-16",
+          "nearby": false,
+          "city_short": "El Segundo"
+        },
+        {
+          "id": "nature-walk-madrona-marsh-nature-center-2027-01-16",
+          "name": "Nature Walk",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-16/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-16/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "discovery-zone-explore-discover-wonder-madrona-marsh-nature-center-2027-01-16",
+          "name": "Discovery Zone: Explore, Discover, Wonder!",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "10:30am-12pm",
+          "price": null,
+          "source_url": "https://www.friendsofmadronamarsh.com/events/discovery-zone-explore-discover-wonder-2/2027-01-16/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/discovery-zone-explore-discover-wonder-2/2027-01-16/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "dream-big-makers-market-enclave-2027-01-16",
+          "name": "Dream Big Makers Market",
+          "venue": "The Enclave",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "11am-3pm",
+          "price": null,
+          "source_url": "https://thegoodvibemarkets.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/dream-big-makers-market-enclave-2027-01-16",
+          "link": "/event/dream-big-makers-market-enclave-2027-01-16",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+          "name": "Write Your Own Portal Fantasy Teen Writing Workshop with Zoe Neuman",
+          "venue": "Moonstone & Mist Bookshop",
+          "city": "Redondo Beach",
+          "date": "2027-01-16",
+          "time": "1pm-2:30pm",
+          "price": "Free",
+          "source_url": "https://www.eventbrite.com/e/write-your-own-portal-fantasy-teen-writing-workshop-with-author-zoe-neuman-tickets-2005065335393",
+          "has_site_event_page": true,
+          "event_path": "/event/portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+          "link": "/event/portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "water-wood-art-show-studio-hermosa-2027-01-16",
+          "name": "Water & Wood Art Show",
+          "venue": "Not Shockboxx + The Studio",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "6pm",
+          "price": "Free",
+          "source_url": "https://studiohermosa.com/event/water-wood-art-show/",
+          "has_site_event_page": true,
+          "event_path": "/event/water-wood-art-show-studio-hermosa-2027-01-16",
+          "link": "/event/water-wood-art-show-studio-hermosa-2027-01-16",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "star-party-madrona-marsh-2027-01-16",
+          "name": "Star Party",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "6:30pm-9pm",
+          "price": null,
+          "source_url": "https://www.friendsofmadronamarsh.com/events/star-party-at-madrona-marsh-2-2/",
+          "has_site_event_page": true,
+          "event_path": "/event/star-party-madrona-marsh-2027-01-16",
+          "link": "/event/star-party-madrona-marsh-2027-01-16",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-17",
+          "name": "Manhattan Beach Winter Sidewalk Sale",
+          "venue": "Downtown Manhattan Beach",
+          "city": "Manhattan Beach",
+          "date": "2027-01-17",
+          "time": "10am-8pm",
+          "price": null,
+          "source_url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "jazz-brunch-w-kendra-black-lighthouse-cafe-2027-01-17",
+          "name": "Jazz Brunch w/ Kendra Black",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-17",
+          "time": "10am",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "native-plant-garden-volunteer-pvic-2027-01-17",
+          "name": "Native Plant Garden Volunteer Event",
+          "venue": "Point Vicente Interpretive Center",
+          "city": "Palos Verdes",
+          "date": "2027-01-17",
+          "time": "10am-12pm",
+          "price": null,
+          "source_url": "https://rpvca.gov/DocumentCenter/View/25518/Native-Plant-Garden-Volunteer-Events-flyer-fall-2027",
+          "has_site_event_page": true,
+          "event_path": "/event/native-plant-garden-volunteer-pvic-2027-01-17",
+          "link": "/event/native-plant-garden-volunteer-pvic-2027-01-17",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "slack-key-festival-rbpac-2027-01-17",
+          "name": "20th and Final Southern California Slack Key Festival",
+          "venue": "Redondo Beach Performing Arts Center",
+          "city": "Redondo Beach",
+          "date": "2027-01-17",
+          "time": "2pm",
+          "price": null,
+          "source_url": "https://slackkeyfest.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/slack-key-festival-rbpac-2027-01-17",
+          "link": "/event/slack-key-festival-rbpac-2027-01-17",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-17",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-17",
+          "time": "6pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "tropical-mlk-sunday-showcase-deep-end-2027-01-17",
+          "name": "Tropical MLK Sunday Showcase w/ Mark Quark, Ben Annand, DJ Dazy",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-17",
+          "time": "Doors 8pm, show 9pm",
+          "price": "$18.15 to $54.15",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/tropical-mlk-sunday-showcase-deep-end-2027-01-17",
+          "link": "/event/tropical-mlk-sunday-showcase-deep-end-2027-01-17",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-18",
+          "name": "Manhattan Beach Winter Sidewalk Sale",
+          "venue": "Downtown Manhattan Beach",
+          "city": "Manhattan Beach",
+          "date": "2027-01-18",
+          "time": "10am-8pm",
+          "price": null,
+          "source_url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2-yd7bw",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2-yd7bw",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "aau-southern-pacific-grand-prix-series-volleyball-courts-1-pier-avenue-2027-01-18",
+          "name": "AAU Southern Pacific Grand Prix Series",
+          "venue": "Volleyball Courts, 1 Pier Avenue",
+          "city": "Hermosa Beach",
+          "date": "2027-01-18",
+          "time": "9am-6pm",
+          "price": null,
+          "source_url": "https://www.hermosabeach.gov/Home/Components/Calendar/Event/12213/20",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.hermosabeach.gov/Home/Components/Calendar/Event/12213/20",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-18",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-18",
+          "time": "4pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jazz-jam-session-w-jacques-lesure-lighthouse-cafe-2027-01-18",
+          "name": "Jazz Jam Session w/ Jacques Lesure",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-18",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "39th-annual-martin-luther-king-jr-parade-and-celebration-martin-luther-king-jr-ave-and-anaheim-st-then-martin-luther-king-jr-park-2027-01-16",
+          "name": "39th Annual Martin Luther King, Jr. Parade and Celebration",
+          "venue": "Martin Luther King, Jr. Ave and Anaheim St; then Martin Luther King Jr. Park",
+          "city": "Long Beach",
+          "date": "2027-01-16",
+          "time": "Parade 10am, park celebration 12pm-5pm",
+          "price": null,
+          "source_url": "https://www.longbeach.gov/press-releases/save-the-date-long-beachs-39th-annual-martin-luther-king-jr.-parade-and-celebration-returns-jan.-16-2027/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.longbeach.gov/press-releases/save-the-date-long-beachs-39th-annual-martin-luther-king-jr.-parade-and-celebration-returns-jan.-16-2027/",
+          "nearby": true,
+          "city_short": "Long Beach"
+        },
+        {
+          "id": "mlk-jr-day-of-service-white-point-nature-preserve-2027-01-18",
+          "name": "MLK Jr. Day of Service",
+          "venue": "White Point Nature Preserve",
+          "city": "San Pedro",
+          "date": "2027-01-18",
+          "time": "9am-12pm",
+          "price": null,
+          "source_url": "https://pvplc.org/events/mlkjrdayofservice01-18/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://pvplc.org/events/mlkjrdayofservice01-18/",
+          "nearby": true,
+          "city_short": "San Pedro"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Where can I volunteer on MLK Day near the South Bay?",
+          "answer": "The Palos Verdes Peninsula Land Conservancy's MLK Jr. Day of Service is on Monday, January 18, from 9am to noon at White Point Nature Preserve in San Pedro. On Sunday, January 17, Point Vicente Interpretive Center in Palos Verdes has a native plant garden volunteer morning from 10am to noon.",
+          "source_urls": [
+            "https://pvplc.org/events/mlkjrdayofservice01-18/",
+            "https://rpvca.gov/DocumentCenter/View/25518/Native-Plant-Garden-Volunteer-Events-flyer-fall-2027"
+          ]
+        },
+        {
+          "question": "Is there an MLK parade near the South Bay in 2027?",
+          "answer": "Long Beach holds its 39th Annual Martin Luther King, Jr. Parade and Celebration on Saturday, January 16, 2027. The parade starts at 10am at Martin Luther King, Jr. Avenue and Anaheim Street, and the celebration at Martin Luther King Jr. Park runs from noon to 5pm.",
+          "source_urls": [
+            "https://www.longbeach.gov/press-releases/save-the-date-long-beachs-39th-annual-martin-luther-king-jr.-parade-and-celebration-returns-jan.-16-2027/"
+          ]
+        },
+        {
+          "question": "What are some family events for MLK weekend?",
+          "answer": "Friends of Madrona Marsh in Torrance has a walk at Henrietta Basin, a nature walk at the marsh, and Discovery Zone on Saturday morning, January 16, followed by a Star Party that evening. The Manhattan Beach Winter Sidewalk Sale continues through Monday, January 18.",
+          "source_urls": [
+            "https://www.friendsofmadronamarsh.com/events/discovery-zone-explore-discover-wonder-2/2027-01-16/",
+            "https://www.friendsofmadronamarsh.com/events/star-party-at-madrona-marsh-2-2/",
+            "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-16/",
+            "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2-yd7bw"
+          ]
+        },
+        {
+          "question": "Are Hermosa Beach city offices closed on MLK Day?",
+          "answer": "Yes. The City of Hermosa Beach lists its city offices as closed on Monday, January 18, 2027, for Martin Luther King Jr. Day.",
+          "source_urls": [
+            "https://www.hermosabeach.gov/i-want-to/view/city-calendar-of-events"
+          ]
+        }
+      ],
+      "internal_links": [
+        {
+          "href": "/south-bay-weekend-jan-15-18-2027",
+          "label": "Full South Bay weekend, Jan 15-18",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-22-24-2027",
+          "label": "South Bay weekend, Jan 22-24",
+          "type": "search_page"
+        },
+        {
+          "href": "/new-years-day-south-bay",
+          "label": "New Year's Day 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-1-3-2027",
+          "label": "South Bay weekend, Jan 1-3",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-8-10-2027",
+          "label": "South Bay weekend, Jan 8-10",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-29-31-2027",
+          "label": "South Bay weekend, Jan 29-31",
+          "type": "search_page"
+        },
+        {
+          "href": "/",
+          "label": "This week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/this-weekend",
+          "label": "This weekend in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/next-week",
+          "label": "Next week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/week/2027-01-11",
+          "label": "Full week starting Jan 11",
+          "type": "board"
+        },
+        {
+          "href": "/week/2027-01-18",
+          "label": "Full week starting Jan 18",
+          "type": "board"
+        },
+        {
+          "href": "/hermosa-beach",
+          "label": "Hermosa Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/manhattan-beach",
+          "label": "Manhattan Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/redondo-beach",
+          "label": "Redondo Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/el-segundo",
+          "label": "El Segundo events",
+          "type": "city"
+        },
+        {
+          "href": "/torrance",
+          "label": "Torrance events",
+          "type": "city"
+        }
+      ],
+      "nearby_section": {
+        "heading": "Nearby in San Pedro and Long Beach",
+        "intro": "Outside the five main cities covered by This Week South Bay.",
+        "event_ids": [
+          "39th-annual-martin-luther-king-jr-parade-and-celebration-martin-luther-king-jr-ave-and-anaheim-st-then-martin-luther-king-jr-park-2027-01-16",
+          "mlk-jr-day-of-service-white-point-nature-preserve-2027-01-18"
+        ]
+      }
+    },
+    {
+      "priority": 4,
+      "slug": "/south-bay-weekend-jan-8-10-2027",
+      "canonical": "https://www.thisweeksouthbay.com/south-bay-weekend-jan-8-10-2027",
+      "file": "04-south-bay-weekend-jan-8-10-2027.md",
+      "title": "South Bay Weekend Events: Jan 8-10, 2027",
+      "meta": "Things to do in the South Bay, January 8-10, 2027: Palos Verdes hikes, Torrance theater and gardening, Redondo Beach workshops, comedy, and live music.",
+      "h1": "Things to do in the South Bay, January 8-10, 2027",
+      "intro": "This weekend, January 8-10, 2027, has three performances of What the Constitution Means to Me at the Nakano Theatre in Torrance. Saturday also has guided walks and a night hike in Palos Verdes, workshops at Moonstone & Mist Bookshop in Redondo Beach, and a free gardening workshop at Madrona Marsh.",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-10",
+      "date_label": "Fri Jan 8 to Sun Jan 10, 2027",
+      "target_queries": [
+        "things to do this weekend south bay",
+        "things to do this weekend torrance january 2027",
+        "things to do this weekend redondo beach january 2027"
+      ],
+      "days": [
+        {
+          "date": "2027-01-08",
+          "label": "Fri Jan 8",
+          "anchor": "day-2027-01-08",
+          "event_ids": [
+            "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-08",
+            "retrofit-lighthouse-cafe-2027-01-08",
+            "jon-franco-smog-city-west-2027-01-08",
+            "10-comics-show-cmc-2027-01-08",
+            "brightsiders-90s-2000s-lighthouse-cafe-2027-01-08",
+            "yachtzee-deep-end-2027-01-08",
+            "dj-black-sheep-lighthouse-cafe-2027-01-08",
+            "what-the-constitution-means-to-me-2027-01-08"
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "label": "Sat Jan 9",
+          "anchor": "day-2027-01-09",
+          "event_ids": [
+            "nature-walk-mcbride-trail-2027-01-09",
+            "outdoor-volunteer-day-agua-amarga-2027-01-09",
+            "nature-walk-madrona-marsh-nature-center-2027-01-09",
+            "native-plant-sales-george-f-canyon-2027-01-09",
+            "local-fix-lighthouse-cafe-2027-01-09",
+            "floral-alchemy-moonstone-mist-2027-01-09",
+            "organic-gardening-101-madrona-marsh-2027-01-09",
+            "nuthin-but-funny-view-2027-01-09",
+            "southeast-sessions-judith-berkson-2027-01-09",
+            "bad-girl-superfreaks-lighthouse-2027-01-09",
+            "night-hike-open-space-trails-portuguese-bend-2027-01-09",
+            "10-comics-show-cmc-2027-01-09",
+            "ca-soul-tones-lighthouse-cafe-2027-01-09",
+            "halloween-jack-spinouts-deep-end-2027-01-09",
+            "dj-flavia-lighthouse-cafe-2027-01-09",
+            "what-the-constitution-means-to-me-2027-01-09"
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "label": "Sun Jan 10",
+          "anchor": "day-2027-01-10",
+          "event_ids": [
+            "jazz-brunch-w-justin-chart-lighthouse-cafe-2027-01-10",
+            "better-daze-lighthouse-2027-01-10",
+            "sunday-current-no-on-cares-deep-end-2027-01-10",
+            "art-journaling-workshop-moonstone-mist-2027-01-10",
+            "wais-reggae-lighthouse-cafe-2027-01-10",
+            "jay-leno-cmc-2027-01-10",
+            "what-the-constitution-means-to-me-2027-01-10"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-08",
+          "name": "Friday Fun (preschoolers, registration required)",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-08",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-08/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-08/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "retrofit-lighthouse-cafe-2027-01-08",
+          "name": "Retrofit",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-08",
+          "time": "5pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jon-franco-smog-city-west-2027-01-08",
+          "name": "Live Music: Jon Franco",
+          "venue": "Smog City West",
+          "city": "Torrance",
+          "date": "2027-01-08",
+          "time": "6pm-9pm",
+          "price": null,
+          "source_url": "https://www.smogcitybrewing.com/west",
+          "has_site_event_page": true,
+          "event_path": "/event/jon-franco-smog-city-west-2027-01-08",
+          "link": "/event/jon-franco-smog-city-west-2027-01-08",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-08",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-08",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-08",
+          "link": "/event/10-comics-show-cmc-2027-01-08",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "brightsiders-90s-2000s-lighthouse-cafe-2027-01-08",
+          "name": "Brightsiders (90’s/2000’s)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-08",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "yachtzee-deep-end-2027-01-08",
+          "name": "Yachtzee (Yacht Rock party)",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-08",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$18.15 to $42.15 (21+)",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/yachtzee-deep-end-2027-01-08",
+          "link": "/event/yachtzee-deep-end-2027-01-08",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "dj-black-sheep-lighthouse-cafe-2027-01-08",
+          "name": "DJ Black Sheep",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-08",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "what-the-constitution-means-to-me-2027-01-08",
+          "name": "What the Constitution Means to Me",
+          "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+          "city": "Torrance",
+          "date": "2027-01-08",
+          "time": null,
+          "price": "$37",
+          "source_url": "https://www.torrancearts.org/shows/what-the-constitution-means-to-me",
+          "has_site_event_page": true,
+          "event_path": "/event/what-the-constitution-means-to-me-2027-01-08",
+          "link": "/event/what-the-constitution-means-to-me-2027-01-08",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "nature-walk-mcbride-trail-2027-01-09",
+          "name": "Nature Walk at McBride Trail",
+          "venue": "McBride Trail",
+          "city": "Palos Verdes",
+          "date": "2027-01-09",
+          "time": "9am",
+          "price": null,
+          "source_url": "https://pvplc.org/events/nature-walk-at-mcbride-trail-01-09/?occurrence=2027-01-09",
+          "has_site_event_page": true,
+          "event_path": "/event/nature-walk-mcbride-trail-2027-01-09",
+          "link": "/event/nature-walk-mcbride-trail-2027-01-09",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "outdoor-volunteer-day-agua-amarga-2027-01-09",
+          "name": "Outdoor Volunteer Day at Agua Amarga Reserve",
+          "venue": "Agua Amarga Reserve",
+          "city": "Palos Verdes",
+          "date": "2027-01-09",
+          "time": "9am-12pm",
+          "price": null,
+          "source_url": "https://pvplc.org/events/outdoor-volunteer-day-at-aguaamarga01-09/?occurrence=2027-01-09",
+          "has_site_event_page": true,
+          "event_path": "/event/outdoor-volunteer-day-agua-amarga-2027-01-09",
+          "link": "/event/outdoor-volunteer-day-agua-amarga-2027-01-09",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "nature-walk-madrona-marsh-nature-center-2027-01-09",
+          "name": "Nature Walk",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-09",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-09/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-09/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "native-plant-sales-george-f-canyon-2027-01-09",
+          "name": "Native Plant Sales at George F Canyon",
+          "venue": "George F Canyon Nature Preserve (Stein Hale trailhead)",
+          "city": "Palos Verdes",
+          "date": "2027-01-09",
+          "time": "10:30am-12pm",
+          "price": null,
+          "source_url": "https://pvplc.org/events/native-plant-sales-at-george-f-canyon-10-11/?occurrence=2027-01-09",
+          "has_site_event_page": true,
+          "event_path": "/event/native-plant-sales-george-f-canyon-2027-01-09",
+          "link": "/event/native-plant-sales-george-f-canyon-2027-01-09",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "local-fix-lighthouse-cafe-2027-01-09",
+          "name": "Local Fix",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-09",
+          "time": "12pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "floral-alchemy-moonstone-mist-2027-01-09",
+          "name": "Floral Alchemy & Manifestation Ritual: Secret Garden of Desires",
+          "venue": "Moonstone & Mist Bookshop",
+          "city": "Redondo Beach",
+          "date": "2027-01-09",
+          "time": "1pm-3pm",
+          "price": "Free",
+          "source_url": "https://www.eventbrite.com/e/floral-alchemy-manifestation-ritual-secret-garden-of-desires-tickets-2007961080645",
+          "has_site_event_page": true,
+          "event_path": "/event/floral-alchemy-moonstone-mist-2027-01-09",
+          "link": "/event/floral-alchemy-moonstone-mist-2027-01-09",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "organic-gardening-101-madrona-marsh-2027-01-09",
+          "name": "Organic Gardening 101",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-09",
+          "time": "1pm-2:30pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/organic-gardening-101/",
+          "has_site_event_page": true,
+          "event_path": "/event/organic-gardening-101-madrona-marsh-2027-01-09",
+          "link": "/event/organic-gardening-101-madrona-marsh-2027-01-09",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "nuthin-but-funny-view-2027-01-09",
+          "name": "Nuthin But Funny Comedy Show",
+          "venue": "View Music Bar",
+          "city": "Torrance",
+          "date": "2027-01-09",
+          "time": "1:30pm-3:30pm",
+          "price": null,
+          "source_url": "https://www.viewmusicbar.live/events/nuthin-but-funny-comedy-show-2",
+          "has_site_event_page": true,
+          "event_path": "/event/nuthin-but-funny-view-2027-01-09",
+          "link": "/event/nuthin-but-funny-view-2027-01-09",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "southeast-sessions-judith-berkson-2027-01-09",
+          "name": "Southeast Sessions: Judith Berkson",
+          "venue": "Southeast Library",
+          "city": "Torrance",
+          "date": "2027-01-09",
+          "time": "2:30pm",
+          "price": null,
+          "source_url": "https://www.library.torranceca.gov/Home/Components/Calendar/Event/45059/320",
+          "has_site_event_page": true,
+          "event_path": "/event/southeast-sessions-judith-berkson-2027-01-09",
+          "link": "/event/southeast-sessions-judith-berkson-2027-01-09",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "bad-girl-superfreaks-lighthouse-2027-01-09",
+          "name": "Bad Girl & The SuperFreaks Saturday Daytime Show (70's Party)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-09",
+          "time": "4pm-7pm",
+          "price": "$12.51",
+          "source_url": "https://badgirlhermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/bad-girl-superfreaks-lighthouse-2027-01-09",
+          "link": "/event/bad-girl-superfreaks-lighthouse-2027-01-09",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "night-hike-open-space-trails-portuguese-bend-2027-01-09",
+          "name": "Night Hike with Open Space and Trails",
+          "venue": "Portuguese Bend Reserve (meet at Burma Road Trailhead)",
+          "city": "Palos Verdes",
+          "date": "2027-01-09",
+          "time": "4:15pm-6:30pm",
+          "price": "$10 per hiker (ages 7+, registration required)",
+          "source_url": "https://www.rpvca.gov/m/newsflash/Home/Detail/2952",
+          "has_site_event_page": true,
+          "event_path": "/event/night-hike-open-space-trails-portuguese-bend-2027-01-09",
+          "link": "/event/night-hike-open-space-trails-portuguese-bend-2027-01-09",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-09",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-09",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-09",
+          "link": "/event/10-comics-show-cmc-2027-01-09",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "ca-soul-tones-lighthouse-cafe-2027-01-09",
+          "name": "CA Soul Tones",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-09",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "halloween-jack-spinouts-deep-end-2027-01-09",
+          "name": "The Halloween Jack w/ The Spinouts",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-09",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$21.75 to $45.75 (21+)",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/halloween-jack-spinouts-deep-end-2027-01-09",
+          "link": "/event/halloween-jack-spinouts-deep-end-2027-01-09",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "dj-flavia-lighthouse-cafe-2027-01-09",
+          "name": "DJ Flavia",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-09",
+          "time": "11pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "what-the-constitution-means-to-me-2027-01-09",
+          "name": "What the Constitution Means to Me",
+          "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+          "city": "Torrance",
+          "date": "2027-01-09",
+          "time": null,
+          "price": "$37",
+          "source_url": "https://www.torrancearts.org/shows/what-the-constitution-means-to-me",
+          "has_site_event_page": true,
+          "event_path": "/event/what-the-constitution-means-to-me-2027-01-09",
+          "link": "/event/what-the-constitution-means-to-me-2027-01-09",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "jazz-brunch-w-justin-chart-lighthouse-cafe-2027-01-10",
+          "name": "Jazz Brunch w/ Justin Chart",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-10",
+          "time": "10am",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "better-daze-lighthouse-2027-01-10",
+          "name": "Better Daze",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-10",
+          "time": "2pm",
+          "price": "Free (limited tickets)",
+          "source_url": "https://betterdazehermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/better-daze-lighthouse-2027-01-10",
+          "link": "/event/better-daze-lighthouse-2027-01-10",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "sunday-current-no-on-cares-deep-end-2027-01-10",
+          "name": "Sunday Current: The No On Cares Band / The Departures / The Blue",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-10",
+          "time": "Doors 1pm, show 2pm",
+          "price": "Free",
+          "source_url": "https://deependlive.com/event/the-no-on-cares-band-the-departures-the-blue/",
+          "has_site_event_page": true,
+          "event_path": "/event/sunday-current-no-on-cares-deep-end-2027-01-10",
+          "link": "/event/sunday-current-no-on-cares-deep-end-2027-01-10",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "art-journaling-workshop-moonstone-mist-2027-01-10",
+          "name": "Art Journaling Workshop",
+          "venue": "Moonstone & Mist Bookshop",
+          "city": "Redondo Beach",
+          "date": "2027-01-10",
+          "time": "4pm-6:30pm",
+          "price": "$35",
+          "source_url": "https://www.maryancilla.com/redondo-beach-art-journal-workshops",
+          "has_site_event_page": true,
+          "event_path": "/event/art-journaling-workshop-moonstone-mist-2027-01-10",
+          "link": "/event/art-journaling-workshop-moonstone-mist-2027-01-10",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-10",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-10",
+          "time": "6pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jay-leno-cmc-2027-01-10",
+          "name": "Jay Leno",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-10",
+          "time": "Doors 5pm, show 7pm",
+          "price": "$37 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/jay-leno-cmc-2027-01-10",
+          "link": "/event/jay-leno-cmc-2027-01-10",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "what-the-constitution-means-to-me-2027-01-10",
+          "name": "What the Constitution Means to Me",
+          "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+          "city": "Torrance",
+          "date": "2027-01-10",
+          "time": null,
+          "price": "$37",
+          "source_url": "https://www.torrancearts.org/shows/what-the-constitution-means-to-me",
+          "has_site_event_page": true,
+          "event_path": "/event/what-the-constitution-means-to-me-2027-01-10",
+          "link": "/event/what-the-constitution-means-to-me-2027-01-10",
+          "nearby": false,
+          "city_short": "Torrance"
+        }
+      ],
+      "faq": [
+        {
+          "question": "What free events are happening January 8-10?",
+          "answer": "Saturday, January 9 has a free nature walk and a free Organic Gardening 101 workshop at Madrona Marsh in Torrance, plus a free Floral Alchemy workshop at Moonstone & Mist Bookshop in Redondo Beach. On Sunday, January 10, Deep End Live and Lighthouse Cafe both have free afternoon music.",
+          "source_urls": [
+            "https://www.friendsofmadronamarsh.com/events/organic-gardening-101/",
+            "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-09/",
+            "https://www.eventbrite.com/e/floral-alchemy-manifestation-ritual-secret-garden-of-desires-tickets-2007961080645",
+            "https://deependlive.com/event/the-no-on-cares-band-the-departures-the-blue/",
+            "https://betterdazehermosa.eventbrite.com"
+          ]
+        },
+        {
+          "question": "Is there a night hike in Palos Verdes this weekend?",
+          "answer": "Yes. The Rancho Palos Verdes night hike at Portuguese Bend Reserve is on Saturday, January 9, from 4:15pm to 6:30pm, meeting at Burma Road Trailhead. It costs $10 per hiker, registration is required, and hikers must be at least 7 years old.",
+          "source_urls": [
+            "https://www.rpvca.gov/m/newsflash/Home/Detail/2952"
+          ]
+        }
+      ],
+      "internal_links": [
+        {
+          "href": "/south-bay-weekend-jan-1-3-2027",
+          "label": "South Bay weekend, Jan 1-3",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-15-18-2027",
+          "label": "Full South Bay weekend, Jan 15-18",
+          "type": "search_page"
+        },
+        {
+          "href": "/new-years-day-south-bay",
+          "label": "New Year's Day 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/mlk-weekend-south-bay",
+          "label": "MLK weekend 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-22-24-2027",
+          "label": "South Bay weekend, Jan 22-24",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-29-31-2027",
+          "label": "South Bay weekend, Jan 29-31",
+          "type": "search_page"
+        },
+        {
+          "href": "/",
+          "label": "This week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/this-weekend",
+          "label": "This weekend in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/next-week",
+          "label": "Next week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/week/2027-01-04",
+          "label": "Full week starting Jan 4",
+          "type": "board"
+        },
+        {
+          "href": "/hermosa-beach",
+          "label": "Hermosa Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/redondo-beach",
+          "label": "Redondo Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/torrance",
+          "label": "Torrance events",
+          "type": "city"
+        }
+      ]
+    },
+    {
+      "priority": 5,
+      "slug": "/south-bay-weekend-jan-15-18-2027",
+      "canonical": "https://www.thisweeksouthbay.com/south-bay-weekend-jan-15-18-2027",
+      "file": "05-south-bay-weekend-jan-15-18-2027.md",
+      "title": "South Bay Long Weekend Events: Jan 15-18, 2027",
+      "meta": "Things to do in the South Bay from Friday, January 15 through Monday, January 18, 2027: art openings, markets, comedy, live music, and nature walks.",
+      "h1": "Things to do in the South Bay, January 15-18, 2027",
+      "intro": "The long weekend runs from Friday, January 15 through Monday, January 18, 2027, with the Manhattan Beach Winter Sidewalk Sale open all four days. Friday brings an exhibition opening at Manhattan Beach Art Center, and Sunday has the final Southern California Slack Key Festival in Redondo Beach.",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-18",
+      "date_label": "Fri Jan 15 to Mon Jan 18, 2027",
+      "target_queries": [
+        "things to do this weekend south bay",
+        "things to do this weekend manhattan beach january 2027",
+        "south bay long weekend january 2027"
+      ],
+      "days": [
+        {
+          "date": "2027-01-15",
+          "label": "Fri Jan 15",
+          "anchor": "day-2027-01-15",
+          "event_ids": [
+            "manhattan-beach-winter-sidewalk-sale-2027-01-15",
+            "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-15",
+            "retrofit-lighthouse-cafe-2027-01-15",
+            "kumusta-exhibition-opening-mbac-2027-01-15",
+            "acoustic-warriors-smog-city-west-2027-01-15",
+            "10-comics-show-cmc-2027-01-15",
+            "golden-angel-view-2027-01-15",
+            "y2k-fridays-launch-lighthouse-2027-01-15",
+            "the-415s-deep-end-2027-01-15",
+            "dj-black-sheep-lighthouse-cafe-2027-01-15"
+          ]
+        },
+        {
+          "date": "2027-01-16",
+          "label": "Sat Jan 16",
+          "anchor": "day-2027-01-16",
+          "event_ids": [
+            "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-16",
+            "henrietta-basin-walk-henrietta-basin-2027-01-16",
+            "lululemon-bodyrok-the-point-2027-01-16",
+            "nature-walk-madrona-marsh-nature-center-2027-01-16",
+            "discovery-zone-explore-discover-wonder-madrona-marsh-nature-center-2027-01-16",
+            "dream-big-makers-market-enclave-2027-01-16",
+            "laugh-first-tell-the-truth-later-ken-miller-2027-01-16",
+            "omg-band-lighthouse-cafe-2027-01-16",
+            "portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+            "electric-duke-lighthouse-2027-01-16",
+            "the-towels-smog-city-2027-01-16",
+            "water-wood-art-show-studio-hermosa-2027-01-16",
+            "star-party-madrona-marsh-2027-01-16",
+            "psychic-standup-karen-rontowski-cmc-2027-01-16",
+            "10-comics-show-cmc-2027-01-16",
+            "dead-peaches-deep-end-2027-01-16",
+            "randy-coleman-band-lighthouse-cafe-2027-01-16",
+            "dj-flavia-lighthouse-cafe-2027-01-16"
+          ]
+        },
+        {
+          "date": "2027-01-17",
+          "label": "Sun Jan 17",
+          "anchor": "day-2027-01-17",
+          "event_ids": [
+            "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-17",
+            "jazz-brunch-w-kendra-black-lighthouse-cafe-2027-01-17",
+            "native-plant-garden-volunteer-pvic-2027-01-17",
+            "slack-key-festival-rbpac-2027-01-17",
+            "aiden-sears-smog-city-west-2027-01-17",
+            "wais-reggae-lighthouse-cafe-2027-01-17",
+            "jay-leno-cmc-2027-01-17",
+            "tropical-mlk-sunday-showcase-deep-end-2027-01-17",
+            "61-candles-lighthouse-2027-01-17"
+          ]
+        },
+        {
+          "date": "2027-01-18",
+          "label": "Martin Luther King Jr. Day, Mon Jan 18",
+          "anchor": "day-2027-01-18",
+          "event_ids": [
+            "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-18",
+            "aau-southern-pacific-grand-prix-series-volleyball-courts-1-pier-avenue-2027-01-18",
+            "wais-reggae-lighthouse-cafe-2027-01-18",
+            "jazz-jam-session-w-jacques-lesure-lighthouse-cafe-2027-01-18"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "manhattan-beach-winter-sidewalk-sale-2027-01-15",
+          "name": "Manhattan Beach Winter Sidewalk Sale",
+          "venue": "downtown Manhattan Beach",
+          "city": "Manhattan Beach",
+          "date": "2027-01-15",
+          "time": "10am-8pm",
+          "price": null,
+          "source_url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale",
+          "has_site_event_page": true,
+          "link": "/event/manhattan-beach-winter-sidewalk-sale-2027-01-15",
+          "nearby": false,
+          "event_path": "/event/manhattan-beach-winter-sidewalk-sale-2027-01-15",
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-15",
+          "name": "Friday Fun (preschoolers, registration required)",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-15",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-15/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-15/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "retrofit-lighthouse-cafe-2027-01-15",
+          "name": "Retrofit",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-15",
+          "time": "5pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "kumusta-exhibition-opening-mbac-2027-01-15",
+          "name": "Kumusta Exhibition Opening Reception",
+          "venue": "Manhattan Beach Art Center",
+          "city": "Manhattan Beach",
+          "date": "2027-01-15",
+          "time": "6pm-8pm",
+          "price": null,
+          "source_url": "https://www.manhattanbeach.gov/Home/Components/Calendar/Event/81883/35",
+          "has_site_event_page": true,
+          "event_path": "/event/kumusta-exhibition-opening-mbac-2027-01-15",
+          "link": "/event/kumusta-exhibition-opening-mbac-2027-01-15",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "acoustic-warriors-smog-city-west-2027-01-15",
+          "name": "Live Music: Acoustic Warriors",
+          "venue": "Smog City West",
+          "city": "Torrance",
+          "date": "2027-01-15",
+          "time": "6pm-9pm",
+          "price": null,
+          "source_url": "https://www.smogcitybrewing.com/west",
+          "has_site_event_page": true,
+          "event_path": "/event/acoustic-warriors-smog-city-west-2027-01-15",
+          "link": "/event/acoustic-warriors-smog-city-west-2027-01-15",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-15",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-15",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-15",
+          "link": "/event/10-comics-show-cmc-2027-01-15",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "golden-angel-view-2027-01-15",
+          "name": "Golden Angel - Spandau Ballet / Fra Lippo Lippi Tribute w/ Thieves Like Us",
+          "venue": "View Music Bar",
+          "city": "Torrance",
+          "date": "2027-01-15",
+          "time": "8pm to midnight",
+          "price": "Free with email RSVP",
+          "source_url": "https://www.viewmusicbar.live/events/golden-angel-a-spandau-ballet-fra-lippo-lippi-tribute-with-thieves-like-us",
+          "has_site_event_page": true,
+          "event_path": "/event/golden-angel-view-2027-01-15",
+          "link": "/event/golden-angel-view-2027-01-15",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "y2k-fridays-launch-lighthouse-2027-01-15",
+          "name": "Launch of Y2K Fridays w/ Y2K2K! Band (New Residency)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-15",
+          "time": "8pm to 1:30am",
+          "price": "Free (limited tickets)",
+          "source_url": "https://y2kfridays.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/y2k-fridays-launch-lighthouse-2027-01-15",
+          "link": "/event/y2k-fridays-launch-lighthouse-2027-01-15",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "the-415s-deep-end-2027-01-15",
+          "name": "The 415s w/ Flowbis & La Penita",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-15",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$18.15 to $36.15",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/the-415s-deep-end-2027-01-15",
+          "link": "/event/the-415s-deep-end-2027-01-15",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "dj-black-sheep-lighthouse-cafe-2027-01-15",
+          "name": "DJ Black Sheep",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-15",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-16",
+          "name": "Manhattan Beach Winter Sidewalk Sale",
+          "venue": "Downtown Manhattan Beach",
+          "city": "Manhattan Beach",
+          "date": "2027-01-16",
+          "time": "10am-8pm",
+          "price": null,
+          "source_url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "henrietta-basin-walk-henrietta-basin-2027-01-16",
+          "name": "Henrietta Basin Walk",
+          "venue": "Henrietta Basin",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "9am-11am",
+          "price": null,
+          "source_url": "https://www.friendsofmadronamarsh.com/events/henrietta-basin-walk/2027-01-16/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/henrietta-basin-walk/2027-01-16/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "lululemon-bodyrok-the-point-2027-01-16",
+          "name": "On the Move: Lululemon Fitness Classes, BODYROK Pilates",
+          "venue": "The Point",
+          "city": "El Segundo",
+          "date": "2027-01-16",
+          "time": "9am",
+          "price": "Free",
+          "source_url": "https://thepointsb.com/stretch-sweat-and-unwind-with-monthly-lululemon-classes-at-the-point/",
+          "has_site_event_page": true,
+          "event_path": "/event/lululemon-bodyrok-the-point-2027-01-16",
+          "link": "/event/lululemon-bodyrok-the-point-2027-01-16",
+          "nearby": false,
+          "city_short": "El Segundo"
+        },
+        {
+          "id": "nature-walk-madrona-marsh-nature-center-2027-01-16",
+          "name": "Nature Walk",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-16/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-16/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "discovery-zone-explore-discover-wonder-madrona-marsh-nature-center-2027-01-16",
+          "name": "Discovery Zone: Explore, Discover, Wonder!",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "10:30am-12pm",
+          "price": null,
+          "source_url": "https://www.friendsofmadronamarsh.com/events/discovery-zone-explore-discover-wonder-2/2027-01-16/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/discovery-zone-explore-discover-wonder-2/2027-01-16/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "dream-big-makers-market-enclave-2027-01-16",
+          "name": "Dream Big Makers Market",
+          "venue": "The Enclave",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "11am-3pm",
+          "price": null,
+          "source_url": "https://thegoodvibemarkets.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/dream-big-makers-market-enclave-2027-01-16",
+          "link": "/event/dream-big-makers-market-enclave-2027-01-16",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "laugh-first-tell-the-truth-later-ken-miller-2027-01-16",
+          "name": "Laugh First, Tell the Truth Later",
+          "venue": "Ken Miller Recreation Center",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "11am",
+          "price": null,
+          "source_url": "https://www.library.torranceca.gov/Home/Components/Calendar/Event/45043/320",
+          "has_site_event_page": true,
+          "event_path": "/event/laugh-first-tell-the-truth-later-ken-miller-2027-01-16",
+          "link": "/event/laugh-first-tell-the-truth-later-ken-miller-2027-01-16",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "omg-band-lighthouse-cafe-2027-01-16",
+          "name": "OMG Band",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "12pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+          "name": "Write Your Own Portal Fantasy Teen Writing Workshop with Zoe Neuman",
+          "venue": "Moonstone & Mist Bookshop",
+          "city": "Redondo Beach",
+          "date": "2027-01-16",
+          "time": "1pm-2:30pm",
+          "price": "Free",
+          "source_url": "https://www.eventbrite.com/e/write-your-own-portal-fantasy-teen-writing-workshop-with-author-zoe-neuman-tickets-2005065335393",
+          "has_site_event_page": true,
+          "event_path": "/event/portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+          "link": "/event/portal-fantasy-teen-workshop-moonstone-mist-2027-01-16",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "electric-duke-lighthouse-2027-01-16",
+          "name": "Electric Duke (Bowie tribute)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "4pm-7pm",
+          "price": "$12.51",
+          "source_url": "https://davidbowietribhermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/electric-duke-lighthouse-2027-01-16",
+          "link": "/event/electric-duke-lighthouse-2027-01-16",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "the-towels-smog-city-2027-01-16",
+          "name": "The Towels",
+          "venue": "Smog City Brewery & Taproom",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "5pm-8pm",
+          "price": null,
+          "source_url": "https://www.smogcitybrewing.com/torrance",
+          "has_site_event_page": true,
+          "event_path": "/event/the-towels-smog-city-2027-01-16",
+          "link": "/event/the-towels-smog-city-2027-01-16",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "water-wood-art-show-studio-hermosa-2027-01-16",
+          "name": "Water & Wood Art Show",
+          "venue": "Not Shockboxx + The Studio",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "6pm",
+          "price": "Free",
+          "source_url": "https://studiohermosa.com/event/water-wood-art-show/",
+          "has_site_event_page": true,
+          "event_path": "/event/water-wood-art-show-studio-hermosa-2027-01-16",
+          "link": "/event/water-wood-art-show-studio-hermosa-2027-01-16",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "star-party-madrona-marsh-2027-01-16",
+          "name": "Star Party",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-16",
+          "time": "6:30pm-9pm",
+          "price": null,
+          "source_url": "https://www.friendsofmadronamarsh.com/events/star-party-at-madrona-marsh-2-2/",
+          "has_site_event_page": true,
+          "event_path": "/event/star-party-madrona-marsh-2027-01-16",
+          "link": "/event/star-party-madrona-marsh-2027-01-16",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "psychic-standup-karen-rontowski-cmc-2027-01-16",
+          "name": "Psychic Standup with Karen Rontowski",
+          "venue": "Comedy & Magic Club, Up Close Room",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "Doors 6pm, show 7pm",
+          "price": "$37 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/psychic-standup-karen-rontowski-cmc-2027-01-16",
+          "link": "/event/psychic-standup-karen-rontowski-cmc-2027-01-16",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-16",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-16",
+          "link": "/event/10-comics-show-cmc-2027-01-16",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "dead-peaches-deep-end-2027-01-16",
+          "name": "Dead Peaches",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-16",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$12.15 to $42.15",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/dead-peaches-deep-end-2027-01-16",
+          "link": "/event/dead-peaches-deep-end-2027-01-16",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "randy-coleman-band-lighthouse-cafe-2027-01-16",
+          "name": "Randy Coleman Band",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "dj-flavia-lighthouse-cafe-2027-01-16",
+          "name": "DJ Flavia",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-16",
+          "time": "11pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-17",
+          "name": "Manhattan Beach Winter Sidewalk Sale",
+          "venue": "Downtown Manhattan Beach",
+          "city": "Manhattan Beach",
+          "date": "2027-01-17",
+          "time": "10am-8pm",
+          "price": null,
+          "source_url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "jazz-brunch-w-kendra-black-lighthouse-cafe-2027-01-17",
+          "name": "Jazz Brunch w/ Kendra Black",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-17",
+          "time": "10am",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "native-plant-garden-volunteer-pvic-2027-01-17",
+          "name": "Native Plant Garden Volunteer Event",
+          "venue": "Point Vicente Interpretive Center",
+          "city": "Palos Verdes",
+          "date": "2027-01-17",
+          "time": "10am-12pm",
+          "price": null,
+          "source_url": "https://rpvca.gov/DocumentCenter/View/25518/Native-Plant-Garden-Volunteer-Events-flyer-fall-2027",
+          "has_site_event_page": true,
+          "event_path": "/event/native-plant-garden-volunteer-pvic-2027-01-17",
+          "link": "/event/native-plant-garden-volunteer-pvic-2027-01-17",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "slack-key-festival-rbpac-2027-01-17",
+          "name": "20th and Final Southern California Slack Key Festival",
+          "venue": "Redondo Beach Performing Arts Center",
+          "city": "Redondo Beach",
+          "date": "2027-01-17",
+          "time": "2pm",
+          "price": null,
+          "source_url": "https://slackkeyfest.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/slack-key-festival-rbpac-2027-01-17",
+          "link": "/event/slack-key-festival-rbpac-2027-01-17",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "aiden-sears-smog-city-west-2027-01-17",
+          "name": "Live Music: Aiden Sears",
+          "venue": "Smog City West",
+          "city": "Torrance",
+          "date": "2027-01-17",
+          "time": "6pm-9pm",
+          "price": null,
+          "source_url": "https://www.smogcitybrewing.com/west",
+          "has_site_event_page": true,
+          "event_path": "/event/aiden-sears-smog-city-west-2027-01-17",
+          "link": "/event/aiden-sears-smog-city-west-2027-01-17",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-17",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-17",
+          "time": "6pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jay-leno-cmc-2027-01-17",
+          "name": "Jay Leno",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-17",
+          "time": "Doors 5pm, show 7pm",
+          "price": "$37 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/jay-leno-cmc-2027-01-17",
+          "link": "/event/jay-leno-cmc-2027-01-17",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "tropical-mlk-sunday-showcase-deep-end-2027-01-17",
+          "name": "Tropical MLK Sunday Showcase w/ Mark Quark, Ben Annand, DJ Dazy",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-17",
+          "time": "Doors 8pm, show 9pm",
+          "price": "$18.15 to $54.15",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/tropical-mlk-sunday-showcase-deep-end-2027-01-17",
+          "link": "/event/tropical-mlk-sunday-showcase-deep-end-2027-01-17",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "61-candles-lighthouse-2027-01-17",
+          "name": "61 Candles (80s tribute)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-17",
+          "time": null,
+          "price": "Free (limited tickets, 21+)",
+          "source_url": "https://61candleshermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/61-candles-lighthouse-2027-01-17",
+          "link": "/event/61-candles-lighthouse-2027-01-17",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "manhattan-beach-winter-sidewalk-sale-downtown-manhattan-beach-2027-01-18",
+          "name": "Manhattan Beach Winter Sidewalk Sale",
+          "venue": "Downtown Manhattan Beach",
+          "city": "Manhattan Beach",
+          "date": "2027-01-18",
+          "time": "10am-8pm",
+          "price": null,
+          "source_url": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2-yd7bw",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2-yd7bw",
+          "nearby": false,
+          "city_short": "Manhattan"
+        },
+        {
+          "id": "aau-southern-pacific-grand-prix-series-volleyball-courts-1-pier-avenue-2027-01-18",
+          "name": "AAU Southern Pacific Grand Prix Series",
+          "venue": "Volleyball Courts, 1 Pier Avenue",
+          "city": "Hermosa Beach",
+          "date": "2027-01-18",
+          "time": "9am-6pm",
+          "price": null,
+          "source_url": "https://www.hermosabeach.gov/Home/Components/Calendar/Event/12213/20",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.hermosabeach.gov/Home/Components/Calendar/Event/12213/20",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-18",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-18",
+          "time": "4pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jazz-jam-session-w-jacques-lesure-lighthouse-cafe-2027-01-18",
+          "name": "Jazz Jam Session w/ Jacques Lesure",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-18",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        }
+      ],
+      "faq": [
+        {
+          "question": "When is the Manhattan Beach Winter Sidewalk Sale?",
+          "answer": "Downtown Manhattan Beach lists the Winter Sidewalk Sale on Friday, January 15 through Monday, January 18, 2027, from 10am to 8pm each day.",
+          "source_urls": [
+            "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale"
+          ]
+        },
+        {
+          "question": "What's happening on Monday, January 18 in the South Bay?",
+          "answer": "Besides the Manhattan Beach sidewalk sale, Hermosa Beach hosts an AAU youth volleyball qualifier on the north side of the pier from 9am to 6pm. Lighthouse Cafe has Wais at 4pm and a jazz jam session at 8pm.",
+          "source_urls": [
+            "https://www.downtownmanhattanbeach.com/event-list/2027/1/15/winter-sidewalk-sale-nsenr-2yay2-yd7bw",
+            "https://www.hermosabeach.gov/Home/Components/Calendar/Event/12213/20",
+            "https://www.thelighthousecafe.net/"
+          ]
+        }
+      ],
+      "internal_links": [
+        {
+          "href": "/mlk-weekend-south-bay",
+          "label": "MLK weekend 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-8-10-2027",
+          "label": "South Bay weekend, Jan 8-10",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-22-24-2027",
+          "label": "South Bay weekend, Jan 22-24",
+          "type": "search_page"
+        },
+        {
+          "href": "/new-years-day-south-bay",
+          "label": "New Year's Day 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-1-3-2027",
+          "label": "South Bay weekend, Jan 1-3",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-29-31-2027",
+          "label": "South Bay weekend, Jan 29-31",
+          "type": "search_page"
+        },
+        {
+          "href": "/",
+          "label": "This week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/this-weekend",
+          "label": "This weekend in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/next-week",
+          "label": "Next week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/week/2027-01-11",
+          "label": "Full week starting Jan 11",
+          "type": "board"
+        },
+        {
+          "href": "/week/2027-01-18",
+          "label": "Full week starting Jan 18",
+          "type": "board"
+        },
+        {
+          "href": "/hermosa-beach",
+          "label": "Hermosa Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/manhattan-beach",
+          "label": "Manhattan Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/redondo-beach",
+          "label": "Redondo Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/el-segundo",
+          "label": "El Segundo events",
+          "type": "city"
+        },
+        {
+          "href": "/torrance",
+          "label": "Torrance events",
+          "type": "city"
+        }
+      ]
+    },
+    {
+      "priority": 6,
+      "slug": "/south-bay-weekend-jan-22-24-2027",
+      "canonical": "https://www.thisweeksouthbay.com/south-bay-weekend-jan-22-24-2027",
+      "file": "06-south-bay-weekend-jan-22-24-2027.md",
+      "title": "South Bay Weekend Events: Jan 22-24, 2027",
+      "meta": "Things to do in the South Bay, January 22-24, 2027: a dog stunt show at Norris Theatre, tribute bands, Deep End Live concerts, comedy, and art openings.",
+      "h1": "Things to do in the South Bay, January 22-24, 2027",
+      "intro": "From January 22-24, 2027, The Canine Stars Stunt Show plays Norris Theatre in Palos Verdes on Friday and Saturday, and Missing Persons perform with Tommy Tutone at Deep End Live in Redondo Beach. Sunday includes a free creative exchange in Torrance and an all-ages Taylor Swift tribute show at Lighthouse Cafe.",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "date_label": "Fri Jan 22 to Sun Jan 24, 2027",
+      "target_queries": [
+        "things to do this weekend south bay",
+        "things to do this weekend redondo beach january 2027",
+        "things to do this weekend el segundo january 2027"
+      ],
+      "days": [
+        {
+          "date": "2027-01-22",
+          "label": "Fri Jan 22",
+          "anchor": "day-2027-01-22",
+          "event_ids": [
+            "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-22",
+            "retrofit-lighthouse-cafe-2027-01-22",
+            "live-music-jon-franco-smog-city-west-2027-01-22",
+            "canine-stars-stunt-show-norris-2027-01-22",
+            "10-comics-show-cmc-2027-01-22",
+            "the-great-divide-tribute-to-phish-deep-end-2027-01-22",
+            "y2k-fridays-mickey-avalon-lighthouse-2027-01-22",
+            "mickey-avalon-and-dj-black-sheep-lighthouse-cafe-2027-01-22",
+            "joel-gaines-nakano-theatre-torrance-cultural-arts-center-2027-01-22"
+          ]
+        },
+        {
+          "date": "2027-01-23",
+          "label": "Sat Jan 23",
+          "anchor": "day-2027-01-23",
+          "event_ids": [
+            "lululemon-barrys-bootcamp-the-point-2027-01-23",
+            "outdoor-volunteer-day-at-alta-vicente-reserve-lower-alta-vicente-reserve-2027-01-23",
+            "nature-walk-madrona-marsh-nature-center-2027-01-23",
+            "georgia-starnes-lighthouse-cafe-2027-01-23",
+            "canine-stars-stunt-show-norris-2027-01-23",
+            "wild-shot-lighthouse-2027-01-23",
+            "winter-exhibitions-opening-pvac-2027-01-23",
+            "10-comics-show-cmc-2027-01-23",
+            "hi-fi-soundtrack-lighthouse-cafe-2027-01-23",
+            "missing-persons-tommy-tutone-deep-end-2027-01-23",
+            "dj-flavia-lighthouse-cafe-2027-01-23",
+            "joel-gaines-nakano-theatre-torrance-cultural-arts-center-2027-01-23"
+          ]
+        },
+        {
+          "date": "2027-01-24",
+          "label": "Sun Jan 24",
+          "anchor": "day-2027-01-24",
+          "event_ids": [
+            "jazz-brunch-w-aiden-sears-lighthouse-cafe-2027-01-24",
+            "the-creative-exchange-toca-2027-01-24",
+            "new-romantics-lighthouse-2027-01-24",
+            "brown-university-jabberwocks-norris-2027-01-24",
+            "live-music-nichole-pruess-trio-smog-city-west-2027-01-24",
+            "wais-reggae-lighthouse-cafe-2027-01-24",
+            "jay-leno-cmc-2027-01-24",
+            "hi-cal-dead-deep-end-2027-01-24"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-22",
+          "name": "Friday Fun (preschoolers, registration required)",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-22",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-22/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-22/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "retrofit-lighthouse-cafe-2027-01-22",
+          "name": "Retrofit",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-22",
+          "time": "5pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "live-music-jon-franco-smog-city-west-2027-01-22",
+          "name": "Live Music: Jon Franco",
+          "venue": "Smog City West",
+          "city": "Torrance",
+          "date": "2027-01-22",
+          "time": "6pm-9pm",
+          "price": null,
+          "source_url": "https://www.smogcitybrewing.com/west",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.smogcitybrewing.com/west",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "canine-stars-stunt-show-norris-2027-01-22",
+          "name": "The Canine Stars Stunt Show",
+          "venue": "Norris Theatre",
+          "city": "Palos Verdes",
+          "date": "2027-01-22",
+          "time": "7pm",
+          "price": "$35 to $65, kids 12 and under $10 off A and B, plus $10 fee",
+          "source_url": "https://app.arts-people.com/?show=315642",
+          "has_site_event_page": true,
+          "event_path": "/event/canine-stars-stunt-show-norris-2027-01-22",
+          "link": "/event/canine-stars-stunt-show-norris-2027-01-22",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-22",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-22",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-22",
+          "link": "/event/10-comics-show-cmc-2027-01-22",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "the-great-divide-tribute-to-phish-deep-end-2027-01-22",
+          "name": "The Great Divide (Tribute to Phish)",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-22",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$23.15 to $45.15 (21+)",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/the-great-divide-tribute-to-phish-deep-end-2027-01-22",
+          "link": "/event/the-great-divide-tribute-to-phish-deep-end-2027-01-22",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "y2k-fridays-mickey-avalon-lighthouse-2027-01-22",
+          "name": "Y2K Fridays with Y2KY2K! plus guest Mickey Avalon",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-22",
+          "time": "8pm to 1:30am",
+          "price": "Free (limited tickets)",
+          "source_url": "https://y2kmickeyavalon.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/y2k-fridays-mickey-avalon-lighthouse-2027-01-22",
+          "link": "/event/y2k-fridays-mickey-avalon-lighthouse-2027-01-22",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "mickey-avalon-and-dj-black-sheep-lighthouse-cafe-2027-01-22",
+          "name": "Mickey Avalon and DJ Black Sheep",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-22",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "joel-gaines-nakano-theatre-torrance-cultural-arts-center-2027-01-22",
+          "name": "Joel Gaines",
+          "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+          "city": "Torrance",
+          "date": "2027-01-22",
+          "time": null,
+          "price": "$37 general admission / $65 with dinner",
+          "source_url": "https://www.torrancearts.org/shows/joel-gaines",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.torrancearts.org/shows/joel-gaines",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "lululemon-barrys-bootcamp-the-point-2027-01-23",
+          "name": "On the Move: Lululemon 5K Run",
+          "venue": "The Point",
+          "city": "El Segundo",
+          "date": "2027-01-23",
+          "time": "9am",
+          "price": "Free",
+          "source_url": "https://thepointsb.com/stretch-sweat-and-unwind-with-monthly-lululemon-classes-at-the-point/",
+          "has_site_event_page": true,
+          "event_path": "/event/lululemon-barrys-bootcamp-the-point-2027-01-23",
+          "link": "/event/lululemon-barrys-bootcamp-the-point-2027-01-23",
+          "nearby": false,
+          "city_short": "El Segundo"
+        },
+        {
+          "id": "outdoor-volunteer-day-at-alta-vicente-reserve-lower-alta-vicente-reserve-2027-01-23",
+          "name": "Outdoor Volunteer Day at Alta Vicente Reserve (Lower)",
+          "venue": "Alta Vicente Reserve",
+          "city": "Palos Verdes",
+          "date": "2027-01-23",
+          "time": "9am-12pm",
+          "price": null,
+          "source_url": "https://pvplc.org/events/ovd-alta-vicente-01-23/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://pvplc.org/events/ovd-alta-vicente-01-23/",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "nature-walk-madrona-marsh-nature-center-2027-01-23",
+          "name": "Nature Walk",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-23",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-23/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-23/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "georgia-starnes-lighthouse-cafe-2027-01-23",
+          "name": "Georgia Starnes",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-23",
+          "time": "12pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "canine-stars-stunt-show-norris-2027-01-23",
+          "name": "The Canine Stars Stunt Show",
+          "venue": "Norris Theatre",
+          "city": "Palos Verdes",
+          "date": "2027-01-23",
+          "time": "2pm",
+          "price": "$35 to $65, kids 12 and under $10 off A and B, plus $10 fee",
+          "source_url": "https://app.arts-people.com/?show=315642",
+          "has_site_event_page": true,
+          "event_path": "/event/canine-stars-stunt-show-norris-2027-01-23",
+          "link": "/event/canine-stars-stunt-show-norris-2027-01-23",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "wild-shot-lighthouse-2027-01-23",
+          "name": "Wild Shot (Rock Covers)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-23",
+          "time": "4pm-7pm",
+          "price": "Free (limited tickets)",
+          "source_url": "https://wildshothermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/wild-shot-lighthouse-2027-01-23",
+          "link": "/event/wild-shot-lighthouse-2027-01-23",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "winter-exhibitions-opening-pvac-2027-01-23",
+          "name": "Winter Exhibitions Opening Reception",
+          "venue": "Palos Verdes Art Center",
+          "city": "Palos Verdes",
+          "date": "2027-01-23",
+          "time": "6pm-9pm",
+          "price": null,
+          "source_url": "https://pvartcenter.org/upcoming_events/glory/",
+          "has_site_event_page": true,
+          "event_path": "/event/winter-exhibitions-opening-pvac-2027-01-23",
+          "link": "/event/winter-exhibitions-opening-pvac-2027-01-23",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-23",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-23",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-23",
+          "link": "/event/10-comics-show-cmc-2027-01-23",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "hi-fi-soundtrack-lighthouse-cafe-2027-01-23",
+          "name": "Hi Fi Soundtrack",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-23",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "missing-persons-tommy-tutone-deep-end-2027-01-23",
+          "name": "Missing Persons w/ Tommy Tutone",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-23",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$30.15 to $60.15 (21+)",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/missing-persons-tommy-tutone-deep-end-2027-01-23",
+          "link": "/event/missing-persons-tommy-tutone-deep-end-2027-01-23",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "dj-flavia-lighthouse-cafe-2027-01-23",
+          "name": "DJ Flavia",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-23",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "joel-gaines-nakano-theatre-torrance-cultural-arts-center-2027-01-23",
+          "name": "Joel Gaines",
+          "venue": "Nakano Theatre / Torrance Cultural Arts Center",
+          "city": "Torrance",
+          "date": "2027-01-23",
+          "time": null,
+          "price": "$37 general admission / $65 with dinner",
+          "source_url": "https://www.torrancearts.org/shows/joel-gaines",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.torrancearts.org/shows/joel-gaines",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "jazz-brunch-w-aiden-sears-lighthouse-cafe-2027-01-24",
+          "name": "Jazz Brunch w/ Aiden Sears",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-24",
+          "time": "10am",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "the-creative-exchange-toca-2027-01-24",
+          "name": "The Creative Exchange",
+          "venue": "George Nakano Theatre, Torrance Cultural Arts Center",
+          "city": "Torrance",
+          "date": "2027-01-24",
+          "time": "12pm",
+          "price": "Free (reservation required)",
+          "source_url": "https://www.torrancearts.org/the-creative-exchange",
+          "has_site_event_page": true,
+          "event_path": "/event/the-creative-exchange-toca-2027-01-24",
+          "link": "/event/the-creative-exchange-toca-2027-01-24",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "new-romantics-lighthouse-2027-01-24",
+          "name": "New Romantics (Taylor Swift tribute)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-24",
+          "time": "2pm-4:30pm",
+          "price": "$23.18",
+          "source_url": "https://taylorswifttribhermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/new-romantics-lighthouse-2027-01-24",
+          "link": "/event/new-romantics-lighthouse-2027-01-24",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "brown-university-jabberwocks-norris-2027-01-24",
+          "name": "Brown University Jabberwocks",
+          "venue": "Norris Theatre",
+          "city": "Palos Verdes",
+          "date": "2027-01-24",
+          "time": "3pm",
+          "price": "$5 plus $10 fee",
+          "source_url": "https://app.arts-people.com/?show=370213",
+          "has_site_event_page": true,
+          "event_path": "/event/brown-university-jabberwocks-norris-2027-01-24",
+          "link": "/event/brown-university-jabberwocks-norris-2027-01-24",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "live-music-nichole-pruess-trio-smog-city-west-2027-01-24",
+          "name": "Live Music: Nichole Pruess Trio",
+          "venue": "Smog City West",
+          "city": "Torrance",
+          "date": "2027-01-24",
+          "time": "6pm-9pm",
+          "price": null,
+          "source_url": "https://www.smogcitybrewing.com/west",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.smogcitybrewing.com/west",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-24",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-24",
+          "time": "6pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jay-leno-cmc-2027-01-24",
+          "name": "Jay Leno",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-24",
+          "time": "Doors 5pm, show 7pm",
+          "price": "$37 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/jay-leno-cmc-2027-01-24",
+          "link": "/event/jay-leno-cmc-2027-01-24",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "hi-cal-dead-deep-end-2027-01-24",
+          "name": "Hi-Cal Dead",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-24",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$24.15 to $48.15 (21+)",
+          "source_url": "https://deependlive.com/",
+          "has_site_event_page": true,
+          "event_path": "/event/hi-cal-dead-deep-end-2027-01-24",
+          "link": "/event/hi-cal-dead-deep-end-2027-01-24",
+          "nearby": false,
+          "city_short": "Redondo"
+        }
+      ],
+      "faq": [
+        {
+          "question": "What's happening in El Segundo this weekend?",
+          "answer": "The Point in El Segundo hosts a free 5K run with Lululemon on Saturday, January 23, at 9am.",
+          "source_urls": [
+            "https://thepointsb.com/stretch-sweat-and-unwind-with-monthly-lululemon-classes-at-the-point/"
+          ]
+        },
+        {
+          "question": "What are some family events this weekend?",
+          "answer": "The Canine Stars Stunt Show is at Norris Theatre on Friday, January 22 at 7pm and Saturday, January 23 at 2pm. Madrona Marsh Nature Center in Torrance has a free nature walk on Saturday from 10am to noon, and Lighthouse Cafe lists Sunday's New Romantics show as all ages with a parent.",
+          "source_urls": [
+            "https://app.arts-people.com/?show=315642",
+            "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-23/",
+            "https://www.thelighthousecafe.net/"
+          ]
+        },
+        {
+          "question": "Is there a free show on Sunday, January 24?",
+          "answer": "Yes. The Creative Exchange at Torrance Cultural Arts Center starts at noon and is free, with reservations required.",
+          "source_urls": [
+            "https://www.torrancearts.org/the-creative-exchange"
+          ]
+        }
+      ],
+      "internal_links": [
+        {
+          "href": "/south-bay-weekend-jan-15-18-2027",
+          "label": "Full South Bay weekend, Jan 15-18",
+          "type": "search_page"
+        },
+        {
+          "href": "/mlk-weekend-south-bay",
+          "label": "MLK weekend 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-29-31-2027",
+          "label": "South Bay weekend, Jan 29-31",
+          "type": "search_page"
+        },
+        {
+          "href": "/new-years-day-south-bay",
+          "label": "New Year's Day 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-1-3-2027",
+          "label": "South Bay weekend, Jan 1-3",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-8-10-2027",
+          "label": "South Bay weekend, Jan 8-10",
+          "type": "search_page"
+        },
+        {
+          "href": "/",
+          "label": "This week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/this-weekend",
+          "label": "This weekend in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/next-week",
+          "label": "Next week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/week/2027-01-18",
+          "label": "Full week starting Jan 18",
+          "type": "board"
+        },
+        {
+          "href": "/hermosa-beach",
+          "label": "Hermosa Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/redondo-beach",
+          "label": "Redondo Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/el-segundo",
+          "label": "El Segundo events",
+          "type": "city"
+        },
+        {
+          "href": "/torrance",
+          "label": "Torrance events",
+          "type": "city"
+        }
+      ]
+    },
+    {
+      "priority": 7,
+      "slug": "/south-bay-weekend-jan-29-31-2027",
+      "canonical": "https://www.thisweeksouthbay.com/south-bay-weekend-jan-29-31-2027",
+      "file": "07-south-bay-weekend-jan-29-31-2027.md",
+      "title": "South Bay Weekend Events: Jan 29-31, 2027",
+      "meta": "Things to do in the South Bay, January 29-31, 2027: Cars & Coffee in El Segundo, Cat in the Hat at Norris Theatre, concerts, comedy, and nature walks.",
+      "h1": "Things to do in the South Bay, January 29-31, 2027",
+      "intro": "The last weekend of January 2027 runs from Friday, January 29 through Sunday, January 31. Saturday starts early with Manhattan Beach Cars & Coffee at The Point in El Segundo and continues with two performances of Cat in the Hat at Norris Theatre in Palos Verdes.",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "date_label": "Fri Jan 29 to Sun Jan 31, 2027",
+      "target_queries": [
+        "things to do this weekend south bay",
+        "things to do this weekend hermosa beach january 2027",
+        "things to do this weekend el segundo january 2027",
+        "south bay events january 2027"
+      ],
+      "days": [
+        {
+          "date": "2027-01-29",
+          "label": "Fri Jan 29",
+          "anchor": "day-2027-01-29",
+          "event_ids": [
+            "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-29",
+            "retrofit-lighthouse-cafe-2027-01-29",
+            "10-comics-show-cmc-2027-01-29",
+            "greg-rose-and-gro-view-2027-01-29",
+            "wax-fanatix-90s-hip-hop-deep-end-2027-01-29",
+            "y2ky2k-2000s-lighthouse-cafe-2027-01-29",
+            "dj-black-sheep-lighthouse-cafe-2027-01-29",
+            "kontrapunktus-armstrong-theatre-torrance-cultural-arts-center-2027-01-29"
+          ]
+        },
+        {
+          "date": "2027-01-30",
+          "label": "Sat Jan 30",
+          "anchor": "day-2027-01-30",
+          "event_ids": [
+            "mb-cars-and-coffee-the-point-2027-01-30",
+            "outdoor-volunteer-day-at-agua-amarga-reserve-agua-amarga-reserve-2027-01-30",
+            "nature-walk-madrona-marsh-nature-center-2027-01-30",
+            "hudson-davis-lighthouse-cafe-2027-01-30",
+            "cat-in-the-hat-norris-2027-01-30-2pm",
+            "saved-by-the-90s-lighthouse-2027-01-30",
+            "cat-in-the-hat-norris-2027-01-30-5pm",
+            "dj-smarty-mcfly-smog-city-west-2027-01-30",
+            "10-comics-show-cmc-2027-01-30",
+            "dick-the-citizen-90s-alternative-lighthouse-cafe-2027-01-30",
+            "doc-martin-deep-end-2027-01-30",
+            "dj-flavia-lighthouse-cafe-2027-01-30"
+          ]
+        },
+        {
+          "date": "2027-01-31",
+          "label": "Sun Jan 31",
+          "anchor": "day-2027-01-31",
+          "event_ids": [
+            "aau-southern-pacific-grand-prix-series-volleyball-courts-1-pier-avenue-2027-01-31",
+            "jazz-brunch-w-lia-booth-lighthouse-cafe-2027-01-31",
+            "lavation-u2-lighthouse-2027-01-31",
+            "wais-reggae-lighthouse-cafe-2027-01-31"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "friday-fun-preschoolers-registration-required-madrona-marsh-nature-center-2027-01-29",
+          "name": "Friday Fun (preschoolers, registration required)",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-29",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-29/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/friday-fun-3/2027-01-29/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "retrofit-lighthouse-cafe-2027-01-29",
+          "name": "Retrofit",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-29",
+          "time": "5pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-29",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-29",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-29",
+          "link": "/event/10-comics-show-cmc-2027-01-29",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "greg-rose-and-gro-view-2027-01-29",
+          "name": "Greg Rose and GRO",
+          "venue": "View Music Bar",
+          "city": "Torrance",
+          "date": "2027-01-29",
+          "time": "Doors 7pm, show 8pm",
+          "price": null,
+          "source_url": "https://www.viewmusicbar.live/events",
+          "has_site_event_page": true,
+          "event_path": "/event/greg-rose-and-gro-view-2027-01-29",
+          "link": "/event/greg-rose-and-gro-view-2027-01-29",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "wax-fanatix-90s-hip-hop-deep-end-2027-01-29",
+          "name": "This is How We Do it... Its Friday night! 90's Hip Hop Dance Party with Wax Fanatix",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-29",
+          "time": "Doors 7pm, show 8pm",
+          "price": "$12.15 to $36.15",
+          "source_url": "https://deependlive.com/event/this-is-how-we-do-it-its-friday-night-90s-hip-hop-dance-party-with-wax-fanatix-2/deep-end-live/redondo-beach-california/",
+          "has_site_event_page": true,
+          "event_path": "/event/wax-fanatix-90s-hip-hop-deep-end-2027-01-29",
+          "link": "/event/wax-fanatix-90s-hip-hop-deep-end-2027-01-29",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "y2ky2k-2000s-lighthouse-cafe-2027-01-29",
+          "name": "Y2KY2K! (2000’s)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-29",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "dj-black-sheep-lighthouse-cafe-2027-01-29",
+          "name": "DJ Black Sheep",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-29",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "kontrapunktus-armstrong-theatre-torrance-cultural-arts-center-2027-01-29",
+          "name": "KONTRAPUNKTUS",
+          "venue": "Armstrong Theatre / Torrance Cultural Arts Center",
+          "city": "Torrance",
+          "date": "2027-01-29",
+          "time": null,
+          "price": "$27 to $37",
+          "source_url": "https://www.torrancearts.org/shows/kontrapunktus",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.torrancearts.org/shows/kontrapunktus",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "mb-cars-and-coffee-the-point-2027-01-30",
+          "name": "Manhattan Beach Cars & Coffee",
+          "venue": "The Point (parking lot)",
+          "city": "El Segundo",
+          "date": "2027-01-30",
+          "time": "7am-10am",
+          "price": null,
+          "source_url": "https://thepointsb.com/manhattan-beach-cars-coffee/",
+          "has_site_event_page": true,
+          "event_path": "/event/mb-cars-and-coffee-the-point-2027-01-30",
+          "link": "/event/mb-cars-and-coffee-the-point-2027-01-30",
+          "nearby": false,
+          "city_short": "El Segundo"
+        },
+        {
+          "id": "outdoor-volunteer-day-at-agua-amarga-reserve-agua-amarga-reserve-2027-01-30",
+          "name": "Outdoor Volunteer Day at Agua Amarga Reserve",
+          "venue": "Agua Amarga Reserve",
+          "city": "Palos Verdes",
+          "date": "2027-01-30",
+          "time": "9am-12pm",
+          "price": null,
+          "source_url": "https://pvplc.org/events/outdoor-volunteer-day-at-aguaamarga01-30/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://pvplc.org/events/outdoor-volunteer-day-at-aguaamarga01-30/",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "nature-walk-madrona-marsh-nature-center-2027-01-30",
+          "name": "Nature Walk",
+          "venue": "Madrona Marsh Nature Center",
+          "city": "Torrance",
+          "date": "2027-01-30",
+          "time": "10am-12pm",
+          "price": "Free",
+          "source_url": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-30/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-30/",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "hudson-davis-lighthouse-cafe-2027-01-30",
+          "name": "Hudson Davis",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-30",
+          "time": "12pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "cat-in-the-hat-norris-2027-01-30-2pm",
+          "name": "Cat in the Hat - Live on Stage",
+          "venue": "Norris Theatre",
+          "city": "Palos Verdes",
+          "date": "2027-01-30",
+          "time": "2pm",
+          "price": "$35 to $65, kids 12 and under $10 off A and B, plus $10 fee",
+          "source_url": "https://app.arts-people.com/?show=316467",
+          "has_site_event_page": true,
+          "event_path": "/event/cat-in-the-hat-norris-2027-01-30-2pm",
+          "link": "/event/cat-in-the-hat-norris-2027-01-30-2pm",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "saved-by-the-90s-lighthouse-2027-01-30",
+          "name": "Saved by the 90's Saturday Daytime Show",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-30",
+          "time": "4pm-7pm",
+          "price": "$12.51",
+          "source_url": "https://savedby90shermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/saved-by-the-90s-lighthouse-2027-01-30",
+          "link": "/event/saved-by-the-90s-lighthouse-2027-01-30",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "cat-in-the-hat-norris-2027-01-30-5pm",
+          "name": "Cat in the Hat - Live on Stage",
+          "venue": "Norris Theatre",
+          "city": "Palos Verdes",
+          "date": "2027-01-30",
+          "time": "5pm",
+          "price": "$35 to $65, kids 12 and under $10 off A and B, plus $10 fee",
+          "source_url": "https://app.arts-people.com/?show=316467",
+          "has_site_event_page": true,
+          "event_path": "/event/cat-in-the-hat-norris-2027-01-30-5pm",
+          "link": "/event/cat-in-the-hat-norris-2027-01-30-5pm",
+          "nearby": false,
+          "city_short": "Palos Verdes"
+        },
+        {
+          "id": "dj-smarty-mcfly-smog-city-west-2027-01-30",
+          "name": "DJ Smarty McFly",
+          "venue": "Smog City West",
+          "city": "Torrance",
+          "date": "2027-01-30",
+          "time": "6pm-9pm",
+          "price": null,
+          "source_url": "https://www.smogcitybrewing.com/west",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.smogcitybrewing.com/west",
+          "nearby": false,
+          "city_short": "Torrance"
+        },
+        {
+          "id": "10-comics-show-cmc-2027-01-30",
+          "name": "10 Comics Show",
+          "venue": "Comedy & Magic Club",
+          "city": "Hermosa Beach",
+          "date": "2027-01-30",
+          "time": "Doors 6:30pm, show 8pm",
+          "price": "$27 (18+)",
+          "source_url": "https://thecomedyandmagicclub.com/events/",
+          "has_site_event_page": true,
+          "event_path": "/event/10-comics-show-cmc-2027-01-30",
+          "link": "/event/10-comics-show-cmc-2027-01-30",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "dick-the-citizen-90s-alternative-lighthouse-cafe-2027-01-30",
+          "name": "Dick The Citizen (90s alternative)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-30",
+          "time": "8pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "doc-martin-deep-end-2027-01-30",
+          "name": "Doc Martin",
+          "venue": "Deep End Live",
+          "city": "Redondo Beach",
+          "date": "2027-01-30",
+          "time": "Doors 8pm, show 9pm",
+          "price": "$36.15 to $60.15 (21+)",
+          "source_url": "https://deependlive.com/event/doc-martin/deep-end-live/redondo-beach-california/",
+          "has_site_event_page": true,
+          "event_path": "/event/doc-martin-deep-end-2027-01-30",
+          "link": "/event/doc-martin-deep-end-2027-01-30",
+          "nearby": false,
+          "city_short": "Redondo"
+        },
+        {
+          "id": "dj-flavia-lighthouse-cafe-2027-01-30",
+          "name": "DJ Flavia",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-30",
+          "time": "Midnight",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "aau-southern-pacific-grand-prix-series-volleyball-courts-1-pier-avenue-2027-01-31",
+          "name": "AAU Southern Pacific Grand Prix Series",
+          "venue": "Volleyball Courts, 1 Pier Avenue",
+          "city": "Hermosa Beach",
+          "date": "2027-01-31",
+          "time": "9am-6pm",
+          "price": null,
+          "source_url": "https://www.hermosabeach.gov/Home/Components/Calendar/Event/12213/20",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.hermosabeach.gov/Home/Components/Calendar/Event/12213/20",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "jazz-brunch-w-lia-booth-lighthouse-cafe-2027-01-31",
+          "name": "Jazz Brunch w/ Lia Booth",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-31",
+          "time": "10am",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "lavation-u2-lighthouse-2027-01-31",
+          "name": "L.A.vation Sunday Funday Show (Tribute to U2)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-31",
+          "time": "2pm-5pm",
+          "price": "$12.51",
+          "source_url": "https://lavationU2tribhermosa.eventbrite.com",
+          "has_site_event_page": true,
+          "event_path": "/event/lavation-u2-lighthouse-2027-01-31",
+          "link": "/event/lavation-u2-lighthouse-2027-01-31",
+          "nearby": false,
+          "city_short": "Hermosa"
+        },
+        {
+          "id": "wais-reggae-lighthouse-cafe-2027-01-31",
+          "name": "Wais (reggae)",
+          "venue": "Lighthouse Cafe",
+          "city": "Hermosa Beach",
+          "date": "2027-01-31",
+          "time": "6pm",
+          "price": null,
+          "source_url": "https://www.thelighthousecafe.net/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.thelighthousecafe.net/",
+          "nearby": false,
+          "city_short": "Hermosa"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Where is Manhattan Beach Cars & Coffee on January 30?",
+          "answer": "Manhattan Beach Cars & Coffee is in the parking lot at The Point, 850 S. Pacific Coast Highway in El Segundo, on Saturday, January 30, 2027, from 7am to 10am.",
+          "source_urls": [
+            "https://thepointsb.com/manhattan-beach-cars-coffee/"
+          ]
+        },
+        {
+          "question": "When is Cat in the Hat at Norris Theatre?",
+          "answer": "Cat in the Hat - Live on Stage has two performances on Saturday, January 30, 2027, at 2pm and 5pm. Tickets are $35 to $65, plus a $10 fee per ticket.",
+          "source_urls": [
+            "https://app.arts-people.com/?show=316467"
+          ]
+        },
+        {
+          "question": "What can I do outdoors this weekend?",
+          "answer": "On Saturday, January 30, the Palos Verdes Peninsula Land Conservancy has a volunteer day at Agua Amarga Reserve from 9am to noon, and Madrona Marsh Nature Center in Torrance has a free nature walk from 10am to noon.",
+          "source_urls": [
+            "https://pvplc.org/events/outdoor-volunteer-day-at-aguaamarga01-30/",
+            "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-30/"
+          ]
+        }
+      ],
+      "internal_links": [
+        {
+          "href": "/south-bay-weekend-jan-22-24-2027",
+          "label": "South Bay weekend, Jan 22-24",
+          "type": "search_page"
+        },
+        {
+          "href": "/new-years-day-south-bay",
+          "label": "New Year's Day 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-1-3-2027",
+          "label": "South Bay weekend, Jan 1-3",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-8-10-2027",
+          "label": "South Bay weekend, Jan 8-10",
+          "type": "search_page"
+        },
+        {
+          "href": "/south-bay-weekend-jan-15-18-2027",
+          "label": "Full South Bay weekend, Jan 15-18",
+          "type": "search_page"
+        },
+        {
+          "href": "/mlk-weekend-south-bay",
+          "label": "MLK weekend 2027",
+          "type": "search_page"
+        },
+        {
+          "href": "/",
+          "label": "This week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/this-weekend",
+          "label": "This weekend in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/next-week",
+          "label": "Next week in the South Bay",
+          "type": "board"
+        },
+        {
+          "href": "/week/2027-01-25",
+          "label": "Full week starting Jan 25",
+          "type": "board"
+        },
+        {
+          "href": "/hermosa-beach",
+          "label": "Hermosa Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/redondo-beach",
+          "label": "Redondo Beach events",
+          "type": "city"
+        },
+        {
+          "href": "/el-segundo",
+          "label": "El Segundo events",
+          "type": "city"
+        },
+        {
+          "href": "/torrance",
+          "label": "Torrance events",
+          "type": "city"
+        }
+      ]
+    }
+  ]
+}

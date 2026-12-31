@@ -2,7 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import EventRow from '../components/EventRow.astro';
 import AppPromo from '../components/AppPromo.astro';
+import JanuaryLinks from '../components/JanuaryLinks.astro';
 import { catalog, groupByWeekday, weekEvents } from '../lib/events';
+import { allJanuaryLinks } from '../lib/searchPages';
 
 const days = groupByWeekday(weekEvents());
 const description =
@@ -52,6 +54,8 @@ const jsonLd = {
   </header>
 
   <AppPromo />
+
+  <JanuaryLinks links={allJanuaryLinks()} />
 
   {
     days.map((day) => (
