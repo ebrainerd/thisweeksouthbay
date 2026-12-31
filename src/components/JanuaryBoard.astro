@@ -69,6 +69,13 @@ const jsonLd = {
     <p class="line"><a href="/">This week</a> · <a href="/next-week">Next week</a></p>
     <p class="search-intro">{page.intro}</p>
     {
+      page.notice ? (
+        <p class="line">
+          <a href={page.notice.href}>{page.notice.text}</a>
+        </p>
+      ) : null
+    }
+    {
       multiDay ? (
         <p class="line">
           {page.days.map((day, index) => (
@@ -104,7 +111,7 @@ const jsonLd = {
         <p class="nearby-intro">{page.nearby_section.intro}</p>
         {nearby.map((group) => (
           <div>
-            {nearby.length > 1 ? <h3 class="day-label">{group.label}</h3> : null}
+            {multiDay ? <h3 class="day-label">{group.label}</h3> : null}
             <ol class="list">
               {group.events.map((event) => (
                 <SnapshotEventRow event={event} />

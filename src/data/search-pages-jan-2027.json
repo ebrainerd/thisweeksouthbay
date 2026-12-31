@@ -9,9 +9,13 @@
       "canonical": "https://www.thisweeksouthbay.com/new-years-day-south-bay",
       "file": "01-new-years-day-south-bay.md",
       "title": "New Year's Day 2027 in the South Bay: Things to Do",
-      "meta": "New Year's Day 2027 events and open restaurants in Hermosa, Manhattan Beach, Redondo Beach, Torrance, and Palos Verdes, plus a nearby ocean plunge.",
+      "meta": "New Year's Day 2027 events and open restaurants in Hermosa, Manhattan Beach, Redondo Beach, Torrance, and Palos Verdes.",
       "h1": "New Year's Day 2027 in the South Bay",
-      "intro": "On Friday, January 1, 2027, you can hear live music at Lighthouse Cafe in Hermosa or walk through Tinker Bell's Neverland in Palos Verdes. This list covers New Year's Day in Hermosa Beach, Manhattan Beach, Redondo Beach, and Torrance, along with the annual ocean swim in nearby San Pedro.",
+      "intro": "On Friday, January 1, 2027, you can hear live music at Lighthouse Cafe in Hermosa or walk through Tinker Bell's Neverland in Palos Verdes. This list covers New Year's Day in Hermosa Beach, Manhattan Beach, Redondo Beach, and Torrance.",
+      "notice": {
+        "text": "The Cabrillo Beach Polar Bears swim moved to Sunday, January 3.",
+        "href": "/south-bay-weekend-jan-1-3-2027"
+      },
       "start_date": "2027-01-01",
       "end_date": "2027-01-01",
       "date_label": "Fri Jan 1, 2027",
@@ -177,33 +181,14 @@
           "link": "/event/dj-black-sheep-lighthouse-2027-01-01",
           "nearby": false,
           "city_short": "Hermosa"
-        },
-        {
-          "id": "cabrillo-beach-polar-bears-new-years-day-swim-cabrillo-beach-2027-01-01",
-          "name": "Cabrillo Beach Polar Bears New Year's Day Swim",
-          "venue": "Cabrillo Beach",
-          "city": "San Pedro",
-          "date": "2027-01-01",
-          "time": "12pm",
-          "price": null,
-          "source_url": "https://www.dailybreeze.com/2026/12/28/rain-or-shine-san-pedro-polar-bears-are-ready-to-take-the-plunge-on-new-years-day/",
-          "has_site_event_page": false,
-          "event_path": null,
-          "link": "https://www.dailybreeze.com/2026/12/28/rain-or-shine-san-pedro-polar-bears-are-ready-to-take-the-plunge-on-new-years-day/",
-          "nearby": true,
-          "source_type": "news_report",
-          "additional_source_urls": [
-            "https://cabrillobeachpolarbears.com/"
-          ],
-          "city_short": "San Pedro"
         }
       ],
       "faq": [
         {
           "question": "Is there a polar bear plunge in the South Bay on New Year's Day?",
-          "answer": "The nearby New Year's Day swim is at Cabrillo Beach in San Pedro, where the Cabrillo Beach Polar Bears hold their annual swim at noon on Friday, January 1, 2027, with a ceremony at 11:30am. Closer to home, the CT3 Foundation Polar Plunge at Manhattan Beach Pier is later in the winter, on Saturday, February 6, 2027.",
+          "answer": "The Cabrillo Beach Polar Bears postponed their San Pedro ocean swim from Friday, January 1 to Sunday, January 3, 2027, with a ceremony at 11:30am and the swim at noon. Closer to home, the CT3 Foundation Polar Plunge at Manhattan Beach Pier is later in the winter, on Saturday, February 6, 2027.",
           "source_urls": [
-            "https://www.dailybreeze.com/2026/12/28/rain-or-shine-san-pedro-polar-bears-are-ready-to-take-the-plunge-on-new-years-day/",
+            "https://www.dailybreeze.com/2026/12/30/cabrillo-polar-bears-postpone-new-years-day-ocean-plunge-to-sunday-jan-3/",
             "https://cabrillobeachpolarbears.com/",
             "https://e.givesmart.com/events/QZl/"
           ]
@@ -310,14 +295,7 @@
           "label": "Torrance events",
           "type": "city"
         }
-      ],
-      "nearby_section": {
-        "heading": "Nearby in San Pedro",
-        "intro": "Outside the five main cities covered by This Week South Bay.",
-        "event_ids": [
-          "cabrillo-beach-polar-bears-new-years-day-swim-cabrillo-beach-2027-01-01"
-        ]
-      }
+      ]
     },
     {
       "priority": 2,
@@ -842,6 +820,21 @@
           "link": "/event/jay-leno-cmc-2027-01-03",
           "nearby": false,
           "city_short": "Hermosa"
+        },
+        {
+          "id": "cabrillo-beach-polar-bears-swim-cabrillo-beach-2027-01-03",
+          "name": "Cabrillo Beach Polar Bears Swim",
+          "venue": "Cabrillo Beach",
+          "city": "San Pedro",
+          "date": "2027-01-03",
+          "time": "11:30am ceremony, noon swim",
+          "price": null,
+          "source_url": "https://www.dailybreeze.com/2026/12/30/cabrillo-polar-bears-postpone-new-years-day-ocean-plunge-to-sunday-jan-3/",
+          "has_site_event_page": false,
+          "event_path": null,
+          "link": "https://www.dailybreeze.com/2026/12/30/cabrillo-polar-bears-postpone-new-years-day-ocean-plunge-to-sunday-jan-3/",
+          "nearby": true,
+          "city_short": "San Pedro"
         }
       ],
       "faq": [
@@ -949,7 +942,14 @@
           "label": "Torrance events",
           "type": "city"
         }
-      ]
+      ],
+      "nearby_section": {
+        "heading": "Nearby in San Pedro",
+        "intro": "Outside the five main cities covered by This Week South Bay.",
+        "event_ids": [
+          "cabrillo-beach-polar-bears-swim-cabrillo-beach-2027-01-03"
+        ]
+      }
     },
     {
       "priority": 3,
