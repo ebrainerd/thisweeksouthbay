@@ -14,6 +14,7 @@ export type SnapshotEvent = {
   event_path: string | null;
   link: string;
   nearby: boolean;
+  status?: 'cancelled';
 };
 
 export type SearchDay = {

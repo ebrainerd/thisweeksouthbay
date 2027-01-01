@@ -519,6 +519,7 @@
           "event_path": "/event/outdoor-volunteer-day-abalone-cove-2027-01-02",
           "link": "/event/outdoor-volunteer-day-abalone-cove-2027-01-02",
           "nearby": false,
+          "status": "cancelled",
           "city_short": "Palos Verdes"
         },
         {
@@ -857,7 +858,7 @@
         },
         {
           "question": "Are there outdoor activities this weekend?",
-          "answer": "On Saturday, January 2, Madrona Marsh Nature Center in Torrance has a free nature walk from 10am to noon, and the Palos Verdes Peninsula Land Conservancy leads a guided walk at George F Canyon at 10:30am. The conservancy also has a volunteer restoration morning at Abalone Cove Reserve from 9:15am to 12:15pm.",
+          "answer": "On Saturday, January 2, Madrona Marsh Nature Center in Torrance has a free nature walk from 10am to noon, and the Palos Verdes Peninsula Land Conservancy leads a guided walk at George F Canyon at 10:30am. The Outdoor Volunteer Day at Abalone Cove Reserve is cancelled due to weather.",
           "source_urls": [
             "https://www.friendsofmadronamarsh.com/events/nature-walk-2-9/2027-01-02/",
             "https://pvplc.org/events/1st-saturday-guided-nature-walk/?occurrence=2027-01-02",

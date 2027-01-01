@@ -15,6 +15,7 @@ export type ListingEvent = {
   blurb: string;
   /** Optional board time override (e.g. "From noon") when the primary gives no clock range. */
   timeLabel?: string;
+  status?: 'cancelled';
 };
 
 export type Issue = {
@@ -212,6 +213,9 @@ export function eventMetaDescription(event: ListingEvent): string {
   const dateLabel = `${weekday} ${month} ${day}`;
   const blurb = (event.blurb || '').trim();
   const blurbPart = blurb ? `${blurb} ` : '';
+  if (event.status === 'cancelled') {
+    return `${event.title} is cancelled due to weather, ${dateLabel} in ${event.city} at ${event.venue}. ${blurbPart}Times and details from This Week South Bay.`;
+  }
   return `${event.title}, ${dateLabel} in ${event.city} at ${event.venue}. ${blurbPart}Times and details from This Week South Bay.`;
 }
 

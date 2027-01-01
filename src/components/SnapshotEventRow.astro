@@ -11,14 +11,15 @@ const eventPages = new Set(catalog.events.map((item) => `/event/${item.slug}`));
 const href =
   event.event_path && eventPages.has(event.event_path) ? event.event_path : event.source_url;
 const external = href.startsWith('http');
+const cancelled = event.status === 'cancelled';
 ---
 
 <li class="row">
   {event.time ? <span class="time">{event.time}</span> : null}
   <a class="title" href={href} rel={external ? 'noopener noreferrer' : undefined}>
-    {event.name}
+    {cancelled ? `Cancelled: ${event.name}` : event.name}
   </a>
   <span class="meta">{event.venue}</span>
   <span class="city">{event.city_short}</span>
-  {event.price ? <span class="cost">{event.price}</span> : null}
+  {event.price && !cancelled ? <span class="cost">{event.price}</span> : null}
 </li>
