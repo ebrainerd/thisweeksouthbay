@@ -8,12 +8,15 @@ interface Props {
 
 const { event } = Astro.props;
 const time = formatTimeRange(event);
+const cancelled = event.status === 'cancelled';
 ---
 
 <li class="row">
   <time class="time" datetime={event.start}>{time}</time>
-  <a class="title" href={`/event/${event.slug}`}>{event.title}</a>
+  <a class="title" href={`/event/${event.slug}`}>
+    {cancelled ? `Cancelled: ${event.title}` : event.title}
+  </a>
   <span class="meta">{event.venue}</span>
   <span class="city">{event.city}</span>
-  {event.cost ? <span class="cost">{event.cost}</span> : null}
+  {event.cost && !cancelled ? <span class="cost">{event.cost}</span> : null}
 </li>

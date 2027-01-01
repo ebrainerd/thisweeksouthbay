@@ -25,7 +25,10 @@ const shortDate = new Intl.DateTimeFormat('en-US', {
   day: 'numeric',
 }).format(toDate(event.start));
 
-const title = `${event.title} | ${shortDate} | South Bay`;
+const cancelled = event.status === 'cancelled';
+const title = cancelled
+  ? `Cancelled: ${event.title} | ${shortDate} | South Bay`
+  : `${event.title} | ${shortDate} | South Bay`;
 const description = eventMetaDescription(event);
 
 const jsonLd: Record<string, unknown> = {
@@ -33,7 +36,9 @@ const jsonLd: Record<string, unknown> = {
   '@type': 'Event',
   name: event.title,
   startDate: event.start,
-  eventStatus: 'https://schema.org/EventScheduled',
+  eventStatus: cancelled
+    ? 'https://schema.org/EventCancelled'
+    : 'https://schema.org/EventScheduled',
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
   location: {
     '@type': 'Place',
@@ -73,6 +78,7 @@ if (event.end) {
 >
   <article class="detail">
     <h1>{event.title}</h1>
+    {cancelled ? <p class="cancelled-note">Cancelled due to weather</p> : null}
     <dl>
       <dt>When</dt>
       <dd>

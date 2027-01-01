@@ -256,6 +256,11 @@ h1.kicker {
   letter-spacing: -0.02em;
 }
 
+.cancelled-note {
+  margin: -0.9rem 0 1.6rem;
+  color: var(--muted);
+}
+
 .detail dl {
   margin: 0 0 1.6rem;
 }
