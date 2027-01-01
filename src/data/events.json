@@ -11346,7 +11346,7 @@
       "venue": "Lighthouse Cafe",
       "address": "30 Pier Ave, Hermosa Beach, CA 90254",
       "category": "Music",
-      "cost": "$55.20",
+      "cost": "$55.20, sold out",
       "audience": "Adults",
       "url": "https://nye2027lighthouse.eventbrite.com",
       "blurb": "",
@@ -11895,21 +11895,6 @@
       "audience": "Anyone",
       "url": "https://app.arts-people.com/?show=316467",
       "blurb": ""
-    },
-    {
-      "slug": "seville-ohio-trio-nye-view-2026-12-31",
-      "title": "Seville & The Ohio Trio Plus NYE Celebration",
-      "start": "2026-12-31T19:00:00-08:00",
-      "end": "2027-01-01T01:00:00-08:00",
-      "city": "Torrance",
-      "venue": "View Music Bar",
-      "address": "1431 W Knox St, Torrance, CA 90501",
-      "category": "Music",
-      "cost": "Reserved $128 / VIP $148",
-      "audience": "Adults",
-      "url": "https://www.viewmusicbar.live/events/seville-the-ohio-trio-plus-new-years-eve-celebration",
-      "blurb": "",
-      "timeLabel": "7pm to 1am"
     },
     {
       "slug": "nye-tres-hombres-project-barley-2026-12-31",
@@ -12653,8 +12638,8 @@
     {
       "slug": "king-harbor-nye-fireworks-2026-12-31",
       "title": "King Harbor's New Year's Eve Fireworks Spectacular",
-      "start": "2026-12-31T21:00:00-08:00",
-      "end": "2026-12-31T21:15:00-08:00",
+      "start": "2026-12-31T20:30:00-08:00",
+      "end": "2026-12-31T20:45:00-08:00",
       "city": "Redondo",
       "venue": "King Harbor / Seaside Lagoon",
       "address": "200 Portofino Way, Redondo Beach, CA 90277",
@@ -12663,7 +12648,7 @@
       "audience": "Anyone",
       "url": "https://www.visitkingharbor.com/event-details/king-harbors-new-years-eve-fireworks-spectacular",
       "blurb": "",
-      "timeLabel": "9pm to 9:15pm, weather permitting"
+      "timeLabel": "8:30pm to 8:45pm, weather permitting"
     },
     {
       "slug": "happy-noon-year-pvld-2026-12-31",
